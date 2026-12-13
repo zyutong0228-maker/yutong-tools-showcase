@@ -879,11 +879,15 @@ class DownloadAppTests(Base):
 
         workspace = self.temp / "工作目录"
         workspace.mkdir()
+        mock_bin = self.temp / "mock-bin"
+        mock_bin.mkdir(exist_ok=True)
+        write_exe(mock_bin / "security", "#!/bin/sh\nexit 0\n")
         runtime = Path(os.environ["WX_CHANNELS_RUNTIME"])
         (runtime / "certs").mkdir(parents=True, exist_ok=True)
         (runtime / "certs" / "channels-local-ca.pem").write_text("x", encoding="utf-8")
         (runtime / "certs" / "channels-local-ca.key").write_text("x", encoding="utf-8")
         env = dict(os.environ, WXC_WORKSPACE=str(workspace), PYTHONUNBUFFERED="1",
+                   PATH=f"{mock_bin}:{os.environ.get('PATH', '')}",
                    WX_CHANNELS_DOWNLOADER=os.environ["FFMPEG"])  # 模拟的下载器已在运行，只要有个文件过检查
         app = ROOT / "download_app.py"
         done = subprocess.run([sys.executable, str(app)], input="\n".join(answers) + "\n", text=True,
