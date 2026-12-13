@@ -1,0 +1,152 @@
+.dashboard-v2 {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: auto;
+}
+
+.main-content:has(.dashboard-b3) {
+  padding-top: 22px;
+  padding-bottom: 48px;
+}
+
+.dashboard-b3 .trend-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  scroll-margin-top: 18px;
+}
+
+.dashboard-b3 .trend-panel:focus {
+  outline: none;
+}
+
+.dashboard-b3 .trend-panel:focus-visible {
+  outline: 2px solid var(--ui-blue);
+  outline-offset: -2px;
+}
+
+.trend-chart-box {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: none;
+  height: 346px;
+  min-height: 346px;
+  padding: 10px 16px 16px;
+  box-sizing: border-box;
+}
+
+.trend-chart-wrapper {
+  position: relative;
+  flex: none;
+  min-width: 0;
+  height: 320px;
+  min-height: 320px;
+  max-height: 320px;
+}
+
+.trend-chart-wrapper canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  max-width: 100%;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.trend-chart-legend {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 0 8px 2px;
+  color: var(--ui-ink-2);
+  font-size: 11px;
+}
+
+.trend-chart-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.trend-chart-legend i {
+  display: inline-block;
+  width: 14px;
+  height: 2px;
+  border-radius: 2px;
+}
+
+.trend-axis-title {
+  position: absolute;
+  z-index: var(--ui-z-raised);
+  top: 4px;
+  color: var(--ui-ink-3);
+  font-size: 11px;
+  line-height: 1.15;
+  letter-spacing: 0;
+  white-space: nowrap;
+  writing-mode: horizontal-tb;
+  text-orientation: mixed;
+  pointer-events: none;
+}
+
+.trend-axis-left { left: 8px; }
+.trend-axis-right { right: 8px; }
+
+.trend-chart-wrapper.has-legend {
+  height: 338px;
+  min-height: 338px;
+  max-height: 338px;
+}
+
+.trend-chart-box:has(.has-legend) {
+  height: 364px;
+  min-height: 364px;
+}
+
+.trend-range-empty {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  color: var(--ui-ink-3);
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .main-content:has(.dashboard-b3) {
+    padding-top: 16px;
+    padding-bottom: 32px;
+  }
+
+  .trend-chart-box {
+    height: 286px;
+    min-height: 286px;
+    padding-inline: 10px;
+  }
+
+  .trend-chart-wrapper {
+    height: 260px;
+    min-height: 260px;
+    max-height: 260px;
+  }
+
+  .trend-chart-wrapper.has-legend {
+    height: 278px;
+    min-height: 278px;
+    max-height: 278px;
+  }
+
+  .trend-chart-box:has(.has-legend) {
+    height: 304px;
+    min-height: 304px;
+  }
+}

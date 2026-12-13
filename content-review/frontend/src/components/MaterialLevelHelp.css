@@ -1,0 +1,49 @@
+/* Inline explanation only: preserve all existing status wording and containers. */
+/* Outrank the weekly report's generic button and hover rules, regardless of CSS load order. */
+button.material-level-help-trigger,
+.single-results-v3 button.material-level-help-trigger,
+.single-results-v3 button.material-level-help-trigger:hover {
+  display: inline;
+  width: auto;
+  height: auto;
+  min-width: 0;
+  min-height: 0;
+  box-shadow: none;
+  margin: 0 0 0 3px;
+  padding: 0;
+  border: 0;
+  border-radius: 3px;
+  background: transparent;
+  color: var(--color-primary);
+  font: inherit;
+  line-height: inherit;
+  cursor: help;
+  vertical-align: baseline;
+}
+.material-level-help-panel {
+  position: fixed;
+  z-index: 10000;
+  box-sizing: border-box;
+  max-height: calc(100dvh - 24px);
+  overflow-y: auto;
+  padding: 16px 18px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  color: var(--color-text-primary);
+  background: var(--color-elevated);
+  box-shadow: var(--shadow-2, 0 8px 28px #16315120);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.material-level-help-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.material-level-help-heading strong { font-weight: 600; }
+.material-level-help-heading button { border: 0; background: transparent; color: var(--color-text-muted); padding: 0 5px; font: inherit; font-size: 22px; cursor: pointer; }
+.material-level-help-panel dl { margin: 10px 0 12px; }
+.material-level-help-panel dl > div { display: flex; align-items: baseline; padding: 5px 0; }
+.material-level-help-panel dt { flex: 0 0 40px; font-weight: 600; }
+.material-level-help-panel dd { margin: 0; }
+.material-level-help-panel .is-current { color: var(--color-primary); }
+.material-level-help-panel p { margin: 0; padding-top: 10px; border-top: 1px solid var(--color-border); color: var(--color-text-muted); font-size: 12px; }
+@media print {
+  .material-level-help-trigger, .material-level-help-panel { display: none !important; }
+}

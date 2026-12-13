@@ -1,0 +1,27 @@
+{
+  "format_version": 1,
+  "migrations": [
+    {
+      "version": 1,
+      "name": "create_migration_metadata",
+      "ledger_algorithm": "legacy-name-v1",
+      "implementation": {
+        "module": "db_migrations",
+        "function": "_create_migration_metadata",
+        "sha256": "827d72a80501663eac35557ee98a97ebe2cf3a1a848aac2ed137bfabc6d17d8a"
+      },
+      "dependencies": {}
+    },
+    {
+      "version": 2,
+      "name": "create_report_history",
+      "ledger_algorithm": "legacy-name-v1",
+      "implementation": {
+        "module": "db_migrations",
+        "function": "_create_report_history",
+        "sha256": "3a9108c8e80f3077ff4fc551a40b64636107e4e062fcb8ce564f85cf164acedc"
+      },
+      "dependencies": {}
+    }
+  ]
+}

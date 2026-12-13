@@ -1,0 +1,313 @@
+/*
+ * 应用外壳（B2，方向 A“安静的专业工具”）：侧边栏、账号切换、手机顶栏和菜单、整屏状态。
+ * 保留 .app-wrapper / .sidebar / .main-area / .main-content 这几个类名，
+ * 因为各页面的样式（打印、手机内边距）还在用它们。
+ */
+
+/* ===== 电脑：侧边栏 ===== */
+.sidebar.shell-side {
+  position: fixed;
+  left: 0; top: 0; bottom: 0;
+  z-index: 50;
+  width: var(--sidebar-width);
+  display: flex;
+  flex-direction: column;
+  padding: 16px 12px 12px;
+  background: var(--ui-bg);
+  border-right: 1px solid var(--ui-line);
+  font-family: var(--ui-font);
+  color: var(--ui-ink);
+}
+/* 上下间距各不相同：LOGO 到账号框 20px，账号框到导航 24px（用户 2026-11-10 定） */
+.shell-side > .shell-brand { margin-bottom: 20px; }
+.shell-side > .shell-account { margin-bottom: 24px; }
+.shell-side > .shell-foot { margin-top: 14px; }
+
+.shell-brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 2px 8px;
+  font: var(--ui-weight-bold) 15px/1 var(--ui-font);
+  letter-spacing: 0.02em;
+  color: var(--ui-ink);
+}
+.shell-brand__mark {
+  width: 22px; height: 22px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: var(--ui-radius-sm);
+  background: var(--ui-ink);
+}
+.shell-brand__mark i {
+  display: block;
+  width: 10px; height: 10px;
+  border: 2px solid #fff;
+  border-top-color: transparent;
+  border-radius: 50%;
+  transform: rotate(-45deg);
+}
+
+/* ===== 账号切换 ===== */
+.shell-account { position: relative; }
+/* 收起时：白底细框，只写账号名（序号只在展开的列表里出现） */
+.shell-account__trigger {
+  width: 100%;
+  height: 38px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 10px 0 12px;
+  border: 1px solid var(--ui-line-strong);
+  border-radius: var(--ui-radius-md);
+  background: var(--ui-panel);
+  color: var(--ui-ink);
+  font: var(--ui-weight-medium) 13.5px/1 var(--ui-font);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color var(--ui-duration) var(--ui-ease), box-shadow var(--ui-duration) var(--ui-ease);
+}
+.shell-account__trigger:hover { border-color: var(--ui-ink-4); }
+.shell-account__trigger[aria-expanded="true"] { border-color: var(--ui-ink); box-shadow: var(--ui-focus-ring); }
+.shell-account__trigger:focus-visible { outline: 2px solid var(--ui-blue); outline-offset: 0; }
+.shell-account__name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.shell-account__name--muted { color: var(--ui-ink-3); font-weight: var(--ui-weight-regular); }
+.shell-account__chevron {
+  width: 14px; height: 14px;
+  flex: none;
+  color: var(--ui-ink-3);
+  transition: transform var(--ui-duration) var(--ui-ease);
+}
+.shell-account__trigger[aria-expanded="true"] .shell-account__chevron { transform: rotate(180deg); }
+
+.shell-account__menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: var(--ui-z-dropdown);
+  width: 264px;
+  padding: 4px;
+  box-sizing: border-box;
+  background: var(--ui-panel);
+  border: 1px solid var(--ui-line);
+  border-radius: 10px;
+  box-shadow: var(--ui-shadow-pop);
+  font-family: var(--ui-font);
+}
+.shell-account__list { max-height: 296px; overflow-y: auto; }
+.shell-account__menu .ui-menu__item { min-width: 0; }
+/* 按序号搜索时的分组小标题；第二组上面加一条细线 */
+.shell-account__group-label { padding: 6px 9px 3px; font: var(--ui-weight-regular) 11.5px/1.4 var(--ui-font); color: var(--ui-ink-3); }
+.shell-account__group + .shell-account__group .shell-account__group-label { margin-top: 4px; padding-top: 9px; border-top: 1px solid var(--ui-line-2); }
+.shell-account__clear { color: var(--ui-ink-2); }
+.shell-account__clear:hover { background: var(--ui-bg); color: var(--ui-ink); }
+.shell-account__clear:focus-visible { outline: 2px solid var(--ui-blue); outline-offset: -2px; }
+.shell-account__dim { display: none; }
+.shell-account__empty {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 12px 10px 10px;
+}
+.shell-account__empty b { font: var(--ui-weight-bold) 13.5px/1.4 var(--ui-font); color: var(--ui-ink); }
+.shell-account__empty p { margin: 0 0 6px; font: var(--ui-weight-regular) 12.5px/1.5 var(--ui-font); color: var(--ui-ink-3); }
+
+/* ===== 导航 ===== */
+.shell-nav {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.shell-nav__item {
+  width: 100%;
+  height: 38px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 7px;
+  background: none;
+  color: var(--ui-ink-2);
+  font: var(--ui-weight-regular) 13.5px/1 var(--ui-font);
+  text-align: left;
+  cursor: pointer;
+  transition: background var(--ui-duration) var(--ui-ease), color var(--ui-duration) var(--ui-ease);
+}
+.shell-nav__item svg { width: 16px; height: 16px; flex: none; color: var(--ui-ink-3); }
+.shell-nav__item:hover { background: var(--ui-sunk); color: var(--ui-ink); }
+.shell-nav__item:hover svg { color: var(--ui-ink-2); }
+.shell-nav__item[aria-current="page"] { background: #e7eaf0; color: var(--ui-ink); font-weight: var(--ui-weight-medium); }
+.shell-nav__item[aria-current="page"] svg { color: var(--ui-ink); }
+.shell-nav__item:focus-visible { outline: 2px solid var(--ui-blue); outline-offset: -2px; }
+
+.shell-foot { display: flex; flex-direction: column; gap: 1px; }
+.shell-foot__item {
+  height: 30px;
+  display: flex;
+  align-items: center;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 7px;
+  background: none;
+  color: var(--ui-ink-3);
+  font: var(--ui-weight-regular) 12.5px/1 var(--ui-font);
+  text-align: left;
+  cursor: pointer;
+}
+.shell-foot__item:hover { background: var(--ui-sunk); color: var(--ui-ink); }
+.shell-foot__item:focus-visible { outline: 2px solid var(--ui-blue); outline-offset: -2px; }
+
+/* ===== 手机：顶栏和菜单（电脑上不显示） ===== */
+.shell-topbar, .shell-drawer { display: none; }
+
+.shell-icon-btn {
+  width: 40px; height: 40px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: var(--ui-radius-md);
+  background: none;
+  color: var(--ui-ink);
+  cursor: pointer;
+}
+.shell-icon-btn svg { width: 20px; height: 20px; }
+.shell-icon-btn:hover { background: var(--ui-sunk); }
+.shell-icon-btn:focus-visible { outline: 2px solid var(--ui-blue); outline-offset: -2px; }
+
+@media screen and (max-width: 900px) {
+  :root { --sidebar-width: 0px; }
+  /* 页内跳转（明细、回到某篇笔记）定位时让开顶栏 */
+  html { scroll-padding-top: 60px; }
+  .app-wrapper { flex-direction: column; padding-top: 53px; }
+  .sidebar.shell-side { display: none; }
+  .main-area { margin-left: 0; min-height: calc(100dvh - 53px); }
+
+  /* 用 fixed 而不是 sticky：外层容器有 overflow-x: hidden，sticky 在那里会失效 */
+  .shell-topbar {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 60;
+    box-sizing: border-box;
+    height: 52px;
+    flex: none;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    padding: 0 8px;
+    background: var(--ui-bg);
+    border-bottom: 1px solid var(--ui-line);
+    font-family: var(--ui-font);
+  }
+  /* 账号菜单相对整条顶栏展开，左右留 8px */
+  .shell-topbar .shell-account { position: static; flex: 1; min-width: 0; }
+  .shell-topbar .shell-account__trigger { width: auto; max-width: 100%; height: 38px; margin-left: 4px; font-size: 14.5px; }
+  .shell-topbar .shell-account__group-label { padding: 8px 10px 4px; font-size: 12.5px; }
+  .shell-topbar .shell-account__menu { top: calc(100% + 4px); left: 8px; right: 8px; z-index: 1; width: auto; padding: 6px; }
+  .shell-topbar .shell-account__list { max-height: 60vh; }
+  .shell-topbar .shell-account .ui-menu__item { min-height: 44px; padding: 0 10px; font-size: 14.5px; }
+  .shell-topbar .shell-account .ui-menu__search .ui-input { height: 38px; font-size: 14.5px; }
+  .shell-topbar .shell-account__dim {
+    display: block;
+    position: fixed;
+    left: 0; right: 0; top: 52px; bottom: 0;
+    background: rgba(16, 24, 40, 0.12);
+  }
+
+  .shell-drawer {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 900;
+    visibility: hidden;
+    pointer-events: none;
+    transition: visibility 0s linear 0.2s;
+  }
+  .shell-drawer[data-open="true"] { visibility: visible; pointer-events: auto; transition: none; }
+  .shell-drawer__scrim {
+    position: absolute;
+    inset: 0;
+    background: rgba(16, 24, 40, 0.32);
+    opacity: 0;
+    transition: opacity 0.2s var(--ui-ease);
+  }
+  .shell-drawer[data-open="true"] .shell-drawer__scrim { opacity: 1; }
+  .shell-drawer__panel {
+    position: absolute;
+    top: 0; bottom: 0; left: 0;
+    width: min(280px, 84vw);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0 12px 14px;
+    overflow-y: auto;
+    background: var(--ui-panel);
+    box-shadow: 18px 0 40px -18px rgba(16, 24, 40, 0.3);
+    font-family: var(--ui-font);
+    color: var(--ui-ink);
+    transform: translateX(-102%);
+    transition: transform 0.2s var(--ui-ease);
+    outline: none;
+  }
+  .shell-drawer[data-open="true"] .shell-drawer__panel { transform: none; }
+  .shell-drawer__head { display: flex; align-items: center; justify-content: space-between; height: 52px; flex: none; margin-right: -4px; }
+  .shell-drawer .shell-nav { flex: none; overflow: visible; }
+  .shell-drawer .shell-nav__item { height: 44px; gap: 11px; font-size: 15px; }
+  .shell-drawer .shell-nav__item svg { width: 18px; height: 18px; }
+  .shell-drawer .shell-foot { margin-top: auto; }
+  .shell-drawer .shell-foot__item { height: 40px; font-size: 14px; }
+}
+
+@media screen and (max-width: 700px) {
+  .main-content { padding: 16px 16px 32px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shell-drawer, .shell-drawer__scrim, .shell-drawer__panel,
+  .shell-account__trigger, .shell-account__chevron, .shell-nav__item { transition: none !important; }
+}
+
+@media print {
+  .shell-topbar, .shell-drawer { display: none !important; }
+}
+
+/* ===== 整屏状态：连接后端、加载账号、出错 ===== */
+.shell-screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 24px;
+  background: var(--ui-bg);
+  color: var(--ui-ink);
+  font-family: var(--ui-font);
+  text-align: center;
+}
+.shell-screen .ui-spinner { width: 16px; height: 16px; color: var(--ui-ink-3); }
+.shell-screen__text { margin: 0; font-size: 13px; color: var(--ui-ink-3); }
+.shell-screen__title { margin: 0; font-size: 15px; font-weight: var(--ui-weight-bold); }
+.shell-screen__desc { margin: 0; max-width: 340px; font-size: 13px; line-height: 1.6; color: var(--ui-ink-2); }
+.shell-screen__desc code {
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: var(--ui-sunk);
+  color: var(--ui-ink);
+  font: var(--ui-weight-medium) 12.5px/1 var(--ui-font);
+}
+.shell-screen__actions { display: flex; gap: 8px; margin-top: 6px; }

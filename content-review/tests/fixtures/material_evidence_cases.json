@@ -1,0 +1,106 @@
+{
+  "cases": [
+    {
+      "id": "empty_content",
+      "note": {"title": "空材料", "content": "", "content_type": "图文", "cover_url": ""},
+      "source_evidence": {},
+      "expected": {"materialLevel": "M0", "hasEffectiveBody": false, "bodyStructure": false, "coverVisual": false, "ocrPending": false, "bodySource": "none", "coverState": "missing"}
+    },
+    {
+      "id": "legacy_plain_body",
+      "note": {"title": "旧正文", "content": "这是一段真实的旧版正文，包含完整的自然语言表达。", "content_type": "图文", "cover_url": ""},
+      "source_evidence": {},
+      "expected": {"materialLevel": "M1", "hasEffectiveBody": true, "bodyStructure": true, "coverVisual": false, "ocrPending": false, "bodySource": "legacy_text", "coverState": "missing"}
+    },
+    {
+      "id": "hashtags_only",
+      "note": {"title": "只有标签", "content": "#五年级 #数学 #学习方法", "content_type": "图文", "cover_url": ""},
+      "source_evidence": {},
+      "expected": {"materialLevel": "M0", "hasEffectiveBody": false, "bodyStructure": false, "coverVisual": false, "ocrPending": false, "bodySource": "none", "coverState": "missing"}
+    },
+    {
+      "id": "page_description_only",
+      "note": {"title": "页面正文", "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。", "content_type": "图文", "cover_url": ""},
+      "source_evidence": {},
+      "expected": {"materialLevel": "M1", "hasEffectiveBody": true, "bodyStructure": true, "coverVisual": false, "ocrPending": false, "bodySource": "page_description", "coverState": "missing"}
+    },
+    {
+      "id": "page_description_and_hashtags",
+      "note": {"title": "正文标签", "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。\n\n【话题标签】\n#五年级 #数学", "content_type": "图文", "cover_url": ""},
+      "source_evidence": {},
+      "expected": {"materialLevel": "M1", "hasEffectiveBody": true, "bodyStructure": true, "coverVisual": false, "ocrPending": false, "bodySource": "page_description", "coverState": "missing"}
+    },
+    {
+      "id": "reliable_body_and_cover",
+      "note": {"title": "正文可靠封面", "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。", "content_type": "图文", "cover_url": "https://img.example/cover.jpg"},
+      "source_evidence": {"cover_role": "cover", "cover_source": "official_metadata", "cover_confirmed": true},
+      "expected": {"materialLevel": "M2", "hasEffectiveBody": true, "bodyStructure": true, "coverVisual": true, "ocrPending": false, "bodySource": "page_description", "coverState": "reliable"}
+    },
+    {
+      "id": "cover_ocr_only",
+      "note": {"title": "封面文字", "content": "【封面 OCR】\n五年级数学提分清单", "content_type": "图文", "cover_url": "https://img.example/cover.jpg"},
+      "source_evidence": {},
+      "expected": {"materialLevel": "M0", "hasEffectiveBody": false, "bodyStructure": false, "coverVisual": false, "ocrPending": false, "bodySource": "none", "coverState": "candidate"}
+    },
+    {
+      "id": "body_ocr_only",
+      "note": {"title": "图片正文", "content": "【正文图片 OCR】\n第一步检查计算习惯。第二步整理错题。第三步复盘原因。", "content_type": "长文", "cover_url": ""},
+      "source_evidence": {"body_image_urls": ["https://img.example/body-1.jpg"]},
+      "expected": {"materialLevel": "M1", "hasEffectiveBody": true, "bodyStructure": true, "coverVisual": false, "ocrPending": false, "bodySource": "body_ocr", "coverState": "missing"}
+    },
+    {
+      "id": "all_ocr_not_started",
+      "note": {"title": "OCR 未执行", "content": "【页面描述】\n[未识别正文]\n\n【封面 OCR】\n[未执行]\n\n【正文图片 OCR】\n图片1：[未执行]\n图片2：[未执行]", "content_type": "长文", "cover_url": ""},
+      "source_evidence": {"body_image_urls": ["https://img.example/body-1.jpg", "https://img.example/body-2.jpg"]},
+      "expected": {"materialLevel": "M3", "hasEffectiveBody": false, "bodyStructure": false, "coverVisual": false, "ocrPending": true, "bodySource": "none", "coverState": "missing"}
+    },
+    {
+      "id": "long_images_without_page_body",
+      "note": {"title": "长文待 OCR", "content": "【页面描述】\n\n【话题标签】\n#数学\n\n【正文图片 OCR】\n[未执行]", "content_type": "长文", "cover_url": "https://img.example/candidate.jpg"},
+      "source_evidence": {"body_image_urls": ["https://img.example/body-1.jpg", "https://img.example/body-2.jpg"]},
+      "expected": {"materialLevel": "M3", "hasEffectiveBody": false, "bodyStructure": false, "coverVisual": false, "ocrPending": true, "bodySource": "none", "coverState": "candidate"}
+    },
+    {
+      "id": "partial_body_ocr",
+      "note": {"title": "OCR 部分完成", "content": "【正文图片 OCR】\n图片1：第一部分讲计算习惯。\n图片2：[识别失败]\n图片3：[未执行]", "content_type": "长文", "cover_url": ""},
+      "source_evidence": {"body_image_urls": ["https://img.example/body-1.jpg", "https://img.example/body-2.jpg", "https://img.example/body-3.jpg"]},
+      "expected": {"materialLevel": "M3", "hasEffectiveBody": false, "bodyStructure": false, "coverVisual": false, "ocrPending": true, "bodySource": "none", "coverState": "missing"}
+    },
+    {
+      "id": "complete_long_body_ocr",
+      "note": {"title": "OCR 完整", "content": "【正文图片 OCR】\n图片1：先描述孩子经常出现的计算错误。\n图片2：再给出三个可以执行的检查步骤。", "content_type": "长文", "cover_url": "https://img.example/cover.jpg"},
+      "source_evidence": {"body_image_urls": ["https://img.example/body-1.jpg", "https://img.example/body-2.jpg"], "cover_role": "cover", "cover_source": "official_metadata", "cover_confirmed": true},
+      "expected": {"materialLevel": "M4", "hasEffectiveBody": true, "bodyStructure": true, "coverVisual": true, "ocrPending": false, "bodySource": "body_ocr", "coverState": "reliable"}
+    },
+    {
+      "id": "empty_cover_url",
+      "note": {"title": "无封面", "content": "这是一段可以分析的正文。", "content_type": "图文", "cover_url": ""},
+      "source_evidence": {"cover_role": "cover", "cover_source": "official_metadata", "cover_confirmed": true},
+      "expected": {"materialLevel": "M1", "hasEffectiveBody": true, "bodyStructure": true, "coverVisual": false, "ocrPending": false, "bodySource": "legacy_text", "coverState": "missing"}
+    },
+    {
+      "id": "single_cover_candidate",
+      "note": {"title": "候选首图", "content": "这是一段可以分析的正文。", "content_type": "图文", "cover_url": "https://img.example/candidate.jpg"},
+      "source_evidence": {},
+      "expected": {"materialLevel": "M1", "hasEffectiveBody": true, "bodyStructure": true, "coverVisual": false, "ocrPending": false, "bodySource": "legacy_text", "coverState": "candidate"}
+    },
+    {
+      "id": "mixed_cover_urls",
+      "note": {"title": "混合图片", "content": "这是一段可以分析的正文。", "content_type": "图文", "cover_url": "https://img.example/a.jpg|https://img.example/b.jpg|https://img.example/icon.png"},
+      "source_evidence": {"cover_role": "cover", "cover_source": "official_metadata", "cover_confirmed": true},
+      "expected": {"materialLevel": "M1", "hasEffectiveBody": true, "bodyStructure": true, "coverVisual": false, "ocrPending": false, "bodySource": "legacy_text", "coverState": "candidate"}
+    },
+    {
+      "id": "collection_status_only",
+      "note": {"title": "只有状态", "content": "【采集状态】\n已获得页面信息，OCR待处理", "content_type": "长文", "cover_url": ""},
+      "source_evidence": {},
+      "expected": {"materialLevel": "M0", "hasEffectiveBody": false, "bodyStructure": false, "coverVisual": false, "ocrPending": false, "bodySource": "none", "coverState": "missing"}
+    },
+    {
+      "id": "unknown_legacy_natural_text",
+      "note": {"title": "历史格式", "content": "页面正文：孩子做题速度慢，先记录每道题的耗时，再定位卡点。", "content_type": "", "cover_url": ""},
+      "source_evidence": {},
+      "expected": {"materialLevel": "M1", "hasEffectiveBody": true, "bodyStructure": true, "coverVisual": false, "ocrPending": false, "bodySource": "legacy_text", "coverState": "missing"}
+    }
+  ]
+}

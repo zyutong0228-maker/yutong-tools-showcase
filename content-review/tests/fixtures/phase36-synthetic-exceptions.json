@@ -1,0 +1,1646 @@
+[
+  {
+    "case_id": "excel-explicit",
+    "entity": "view",
+    "field": "/notes/w-a~11~1source-row:2/private_messages",
+    "old": {
+      "type": "int",
+      "value": 0
+    },
+    "new": {
+      "type": "NoneType",
+      "value": null
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧 Excel 未提供私信仍由旧表默认 0；新协议保存 NULL，未知不冒充零。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "新笔记、明确 12% 与点赞 0，未提供私信"
+  },
+  {
+    "case_id": "excel-fraction",
+    "entity": "view",
+    "field": "/notes/w-a~11~1source-row:2/private_messages",
+    "old": {
+      "type": "int",
+      "value": 0
+    },
+    "new": {
+      "type": "NoneType",
+      "value": null
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "明确 0.12 比率一致；差异仅为未提供私信的旧默认 0 与新 NULL。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "新笔记、裸 0.12 属合法 fraction-v1，私信未提供"
+  },
+  {
+    "case_id": "excel-bare-rate",
+    "entity": "view",
+    "field": "/actions/0",
+    "old": {
+      "type": "str",
+      "value": "insert"
+    },
+    "new": {
+      "type": "str",
+      "value": "error"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "用户确认比率使用百分比表达（如 12%）；来源未知的裸 12 不猜单位，新合成路径拒绝。内部仍为 0..1，未接正式页。",
+    "condition": "虚构 Excel 封面点击率为裸 12，不带百分号"
+  },
+  {
+    "case_id": "excel-bare-rate",
+    "entity": "view",
+    "field": "/notes/w-a~11~1source-row:2",
+    "old": {
+      "type": "dict",
+      "value": {
+        "account_id": 1,
+        "title": "虚构裸比率",
+        "publish_date": "2026-10-01",
+        "publish_at": "",
+        "content_type": "",
+        "impressions": null,
+        "views": null,
+        "cover_click_rate": 0.12,
+        "likes": null,
+        "comments": null,
+        "saves": null,
+        "new_followers": null,
+        "shares": null,
+        "avg_view_duration": null,
+        "danmaku": null,
+        "is_hidden": 0,
+        "private_messages": 0,
+        "content": "",
+        "topic": "",
+        "hook": "",
+        "cover_url": "",
+        "workspace_id": "w-a"
+      }
+    },
+    "new": {
+      "type": "missing"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "用户确认比率使用百分比表达（如 12%）；来源未知的裸 12 不猜单位，新合成路径拒绝。内部仍为 0..1，未接正式页。",
+    "condition": "虚构 Excel 封面点击率为裸 12，不带百分号"
+  },
+  {
+    "case_id": "excel-negative",
+    "entity": "view",
+    "field": "/actions/0",
+    "old": {
+      "type": "str",
+      "value": "error"
+    },
+    "new": {
+      "type": "str",
+      "value": "insert"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧 Excel 对涨粉沿用非负数校验并拒绝整行；新协议保留负涨粉。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "仅涨粉为 -3，其余输入合法"
+  },
+  {
+    "case_id": "excel-negative",
+    "entity": "view",
+    "field": "/notes/w-a~11~1source-row:2",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "dict",
+      "value": {
+        "account_id": 1,
+        "title": "虚构负涨粉",
+        "publish_date": "2026-10-01",
+        "publish_at": "",
+        "content_type": "",
+        "impressions": null,
+        "views": null,
+        "cover_click_rate": null,
+        "likes": null,
+        "comments": null,
+        "saves": null,
+        "new_followers": -3,
+        "shares": null,
+        "avg_view_duration": null,
+        "danmaku": null,
+        "is_hidden": 0,
+        "private_messages": null,
+        "content": "",
+        "topic": "",
+        "hook": "",
+        "cover_url": "",
+        "workspace_id": "w-a"
+      }
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧 Excel 对涨粉沿用非负数校验并拒绝整行；新协议保留负涨粉。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "仅涨粉为 -3，其余输入合法"
+  },
+  {
+    "case_id": "excel-partial",
+    "entity": "view",
+    "field": "/notes/w-a~11~111/avg_view_duration",
+    "old": {
+      "type": "NoneType",
+      "value": null
+    },
+    "new": {
+      "type": "float",
+      "value": 0.0
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "覆盖模式下旧 Excel 把省略指标写 NULL；新协议只应用明确提供的点赞，保留其他历史值。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "既有笔记，仅提供标题、日期、点赞 5，overwrite=True"
+  },
+  {
+    "case_id": "excel-partial",
+    "entity": "view",
+    "field": "/notes/w-a~11~111/cover_click_rate",
+    "old": {
+      "type": "NoneType",
+      "value": null
+    },
+    "new": {
+      "type": "float",
+      "value": 0.0
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "覆盖模式下旧 Excel 把省略指标写 NULL；新协议只应用明确提供的点赞，保留其他历史值。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "既有笔记，仅提供标题、日期、点赞 5，overwrite=True"
+  },
+  {
+    "case_id": "excel-partial",
+    "entity": "view",
+    "field": "/notes/w-a~11~111/danmaku",
+    "old": {
+      "type": "NoneType",
+      "value": null
+    },
+    "new": {
+      "type": "int",
+      "value": 0
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "覆盖模式下旧 Excel 把省略指标写 NULL；新协议只应用明确提供的点赞，保留其他历史值。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "既有笔记，仅提供标题、日期、点赞 5，overwrite=True"
+  },
+  {
+    "case_id": "excel-partial",
+    "entity": "view",
+    "field": "/notes/w-a~11~111/impressions",
+    "old": {
+      "type": "NoneType",
+      "value": null
+    },
+    "new": {
+      "type": "int",
+      "value": 0
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "覆盖模式下旧 Excel 把省略指标写 NULL；新协议只应用明确提供的点赞，保留其他历史值。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "既有笔记，仅提供标题、日期、点赞 5，overwrite=True"
+  },
+  {
+    "case_id": "excel-partial",
+    "entity": "view",
+    "field": "/notes/w-a~11~111/new_followers",
+    "old": {
+      "type": "NoneType",
+      "value": null
+    },
+    "new": {
+      "type": "int",
+      "value": -3
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "覆盖模式下旧 Excel 把省略指标写 NULL；新协议只应用明确提供的点赞，保留其他历史值。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "既有笔记，仅提供标题、日期、点赞 5，overwrite=True"
+  },
+  {
+    "case_id": "excel-partial",
+    "entity": "view",
+    "field": "/notes/w-a~11~111/saves",
+    "old": {
+      "type": "NoneType",
+      "value": null
+    },
+    "new": {
+      "type": "int",
+      "value": 0
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "覆盖模式下旧 Excel 把省略指标写 NULL；新协议只应用明确提供的点赞，保留其他历史值。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "既有笔记，仅提供标题、日期、点赞 5，overwrite=True"
+  },
+  {
+    "case_id": "excel-partial",
+    "entity": "view",
+    "field": "/notes/w-a~11~111/shares",
+    "old": {
+      "type": "NoneType",
+      "value": null
+    },
+    "new": {
+      "type": "int",
+      "value": 0
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "覆盖模式下旧 Excel 把省略指标写 NULL；新协议只应用明确提供的点赞，保留其他历史值。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "既有笔记，仅提供标题、日期、点赞 5，overwrite=True"
+  },
+  {
+    "case_id": "excel-partial",
+    "entity": "view",
+    "field": "/notes/w-a~11~111/views",
+    "old": {
+      "type": "NoneType",
+      "value": null
+    },
+    "new": {
+      "type": "int",
+      "value": 100
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "覆盖模式下旧 Excel 把省略指标写 NULL；新协议只应用明确提供的点赞，保留其他历史值。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "既有笔记，仅提供标题、日期、点赞 5，overwrite=True"
+  },
+  {
+    "case_id": "excel-datetime",
+    "entity": "view",
+    "field": "/notes/w-a~11~1source-row:2/private_messages",
+    "old": {
+      "type": "int",
+      "value": 0
+    },
+    "new": {
+      "type": "NoneType",
+      "value": null
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "日期列别名与时分秒缺陷已修复；剩余差异仅为私信未知值。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "首次发布时间明确包含年份和时分秒，私信未提供"
+  },
+  {
+    "case_id": "text-insert",
+    "entity": "view",
+    "field": "/notes/w-a~11~1source-row:1/avg_view_duration",
+    "old": {
+      "type": "int",
+      "value": 0
+    },
+    "new": {
+      "type": "NoneType",
+      "value": null
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧文本路径对未提供指标使用旧表默认 0；新协议保存 NULL，不能视为数值等价。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "新笔记、点赞 0、评论明确空，其余指标省略"
+  },
+  {
+    "case_id": "text-insert",
+    "entity": "view",
+    "field": "/notes/w-a~11~1source-row:1/cover_click_rate",
+    "old": {
+      "type": "float",
+      "value": 0.0
+    },
+    "new": {
+      "type": "NoneType",
+      "value": null
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧文本路径对未提供指标使用旧表默认 0；新协议保存 NULL，不能视为数值等价。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "新笔记、点赞 0、评论明确空，其余指标省略"
+  },
+  {
+    "case_id": "text-insert",
+    "entity": "view",
+    "field": "/notes/w-a~11~1source-row:1/danmaku",
+    "old": {
+      "type": "int",
+      "value": 0
+    },
+    "new": {
+      "type": "NoneType",
+      "value": null
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧文本路径对未提供指标使用旧表默认 0；新协议保存 NULL，不能视为数值等价。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "新笔记、点赞 0、评论明确空，其余指标省略"
+  },
+  {
+    "case_id": "text-insert",
+    "entity": "view",
+    "field": "/notes/w-a~11~1source-row:1/impressions",
+    "old": {
+      "type": "int",
+      "value": 0
+    },
+    "new": {
+      "type": "NoneType",
+      "value": null
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧文本路径对未提供指标使用旧表默认 0；新协议保存 NULL，不能视为数值等价。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "新笔记、点赞 0、评论明确空，其余指标省略"
+  },
+  {
+    "case_id": "text-insert",
+    "entity": "view",
+    "field": "/notes/w-a~11~1source-row:1/new_followers",
+    "old": {
+      "type": "int",
+      "value": 0
+    },
+    "new": {
+      "type": "NoneType",
+      "value": null
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧文本路径对未提供指标使用旧表默认 0；新协议保存 NULL，不能视为数值等价。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "新笔记、点赞 0、评论明确空，其余指标省略"
+  },
+  {
+    "case_id": "text-insert",
+    "entity": "view",
+    "field": "/notes/w-a~11~1source-row:1/private_messages",
+    "old": {
+      "type": "int",
+      "value": 0
+    },
+    "new": {
+      "type": "NoneType",
+      "value": null
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧文本路径对未提供指标使用旧表默认 0；新协议保存 NULL，不能视为数值等价。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "新笔记、点赞 0、评论明确空，其余指标省略"
+  },
+  {
+    "case_id": "text-insert",
+    "entity": "view",
+    "field": "/notes/w-a~11~1source-row:1/shares",
+    "old": {
+      "type": "int",
+      "value": 0
+    },
+    "new": {
+      "type": "NoneType",
+      "value": null
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧文本路径对未提供指标使用旧表默认 0；新协议保存 NULL，不能视为数值等价。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "新笔记、点赞 0、评论明确空，其余指标省略"
+  },
+  {
+    "case_id": "text-material-merge",
+    "entity": "view",
+    "field": "/actions/0",
+    "old": {
+      "type": "str",
+      "value": "update"
+    },
+    "new": {
+      "type": "str",
+      "value": "skip"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧非覆盖文本路径合并材料；新合成协议保守跳过已有整组材料，保留旧原文。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "既有正文、overwrite=False、输入新的页面描述"
+  },
+  {
+    "case_id": "text-material-merge",
+    "entity": "view",
+    "field": "/notes/w-a~11~111/content",
+    "old": {
+      "type": "str",
+      "value": "【页面描述】\n新增虚构材料\n\n【话题标签】\n\n\n【封面 OCR】\n\n\n【正文图片 OCR】\n\n\n【采集状态】\n"
+    },
+    "new": {
+      "type": "str",
+      "value": "甲的正文"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧非覆盖文本路径合并材料；新合成协议保守跳过已有整组材料，保留旧原文。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "既有正文、overwrite=False、输入新的页面描述"
+  },
+  {
+    "case_id": "protocol",
+    "entity": "view",
+    "field": "/after_one_hour",
+    "old": {
+      "type": "str",
+      "value": "expired"
+    },
+    "new": {
+      "type": "str",
+      "value": "confirmed"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "第 13 节已批准的合成协议：成功持久回执重放/重启复用，未确认有效期 24 小时；不授权正式替换。",
+    "condition": "同一个已成功批次重试或重启，以及未确认批次一小时后与 TTL 对照"
+  },
+  {
+    "case_id": "protocol",
+    "entity": "view",
+    "field": "/pending_ttl_seconds",
+    "old": {
+      "type": "int",
+      "value": 1800
+    },
+    "new": {
+      "type": "int",
+      "value": 86400
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "第 13 节已批准的合成协议：成功持久回执重放/重启复用，未确认有效期 24 小时；不授权正式替换。",
+    "condition": "同一个已成功批次重试或重启，以及未确认批次一小时后与 TTL 对照"
+  },
+  {
+    "case_id": "protocol",
+    "entity": "view",
+    "field": "/repeat",
+    "old": {
+      "type": "str",
+      "value": "consumed"
+    },
+    "new": {
+      "type": "str",
+      "value": "original_receipt"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "第 13 节已批准的合成协议：成功持久回执重放/重启复用，未确认有效期 24 小时；不授权正式替换。",
+    "condition": "同一个已成功批次重试或重启，以及未确认批次一小时后与 TTL 对照"
+  },
+  {
+    "case_id": "protocol",
+    "entity": "view",
+    "field": "/restart",
+    "old": {
+      "type": "str",
+      "value": "restarted"
+    },
+    "new": {
+      "type": "str",
+      "value": "original_receipt"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "第 13 节已批准的合成协议：成功持久回执重放/重启复用，未确认有效期 24 小时；不授权正式替换。",
+    "condition": "同一个已成功批次重试或重启，以及未确认批次一小时后与 TTL 对照"
+  },
+  {
+    "case_id": "excel-fault",
+    "entity": "view",
+    "field": "/written/0",
+    "old": {
+      "type": "str",
+      "value": "虚构故障0"
+    },
+    "new": {
+      "type": "missing"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "第 13 节已批准的合成原子性：第二行注入意外写入失败，旧 Excel 保留第一/三行，新服务整批回滚。",
+    "condition": "三条合法虚构输入，在第二条业务 INSERT 前抛出 SQLite 意外错误"
+  },
+  {
+    "case_id": "excel-fault",
+    "entity": "view",
+    "field": "/written/1",
+    "old": {
+      "type": "str",
+      "value": "虚构故障2"
+    },
+    "new": {
+      "type": "missing"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "第 13 节已批准的合成原子性：第二行注入意外写入失败，旧 Excel 保留第一/三行，新服务整批回滚。",
+    "condition": "三条合法虚构输入，在第二条业务 INSERT 前抛出 SQLite 意外错误"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/markdown",
+    "old": {
+      "type": "str",
+      "value": "# 虚构账号甲 运营周报\n\n周期：虚构周期\n\n版本：本地版\n\n## 本期复盘\n\n1 篇笔记，平均阅读 100，互动率 暂无数据。当前样本较少，先补充材料，暂不判断趋势。\n\n## 关键数据与数据依据\n\n虚构周期 共发布 1 篇笔记，观看量 100，互动率 暂无数据，收藏 0。\n\n封面点击率 0%，该值只作为指标事实。\n\n材料覆盖：可靠正文 1/1，可靠封面 0/1。\n\n可用笔记：1 · 累计阅读：100 · 累计互动：0 · 发布笔记数：1 篇 · 平均阅读数：100.0 · 互动率：暂无数据 · 封面点击率：0%\n\n## 本期内容表现\n\n本期全部 1 篇。\n\n### 同名笔记\n\n2026-09-01 · 阅读 100 · 互动 暂无数据 · TOP 内容\n\n**数据判断**：已证实事实：阅读 100，点赞 0，收藏 0，评论 暂无数据，互动率 暂无数据。账号平均阅读 100。\n\n**关注点**：已证实事实：本篇按阅读数进入当前周期 TOP 内容。标题共 4 字。材料不足：当前缺少可靠封面。 正文观察：已读取可靠正文，共 13 字，1 个非空段落；未检测到明确行动引导文本。 封面材料：缺少可靠封面，视觉结论保持关闭。 待验证假设：标题文本方向可以作为后续测试候选，需通过新内容数据验证。\n\n**下一篇建议**：待验证方向：保留标题文本候选，基于原文逐项核对主题、段落和行动引导，补充并确认可靠封面。\n\n**选题方向**：标题候选：围绕《同名笔记》保留原主题，只测试一个可识别的文本变量，并用新内容数据验证。\n\n材料提示：材料等级 M1，允许分析 数据事实、标题文本观察、bodyTheme、正文结构、正文开头、正文结尾、行动引导、imageText\n\n## 候选问题内容\n\n暂无需要关注的问题内容。\n\n## 下周计划\n\n暂无可确认的分析。\n\n### 记录标题与指标候选方向\n\n要做什么：根据当前周期 TOP 内容的标题文本和真实指标记录待验证假设。排序只说明本期相对位置，后续需要新内容数据验证。\n\n看什么结果：每次只调整一个标题文本变量，并记录新内容表现\n\n### 补齐材料缺口\n\n要做什么：当前可靠正文 1/1，可靠封面 0/1。优先补齐材料后生成新报告，历史快照保持不变。\n\n看什么结果：确认正文来源和封面角色\n\n### 逐项验证候选原因\n\n要做什么：标题、正文和视觉原因分开验证。缺少对应材料时保留为假设，不写成确定结论。\n\n看什么结果：标题用新内容数据验证，正文引用原文，视觉读取可靠图片\n"
+    },
+    "new": {
+      "type": "str",
+      "value": "# 虚构账号甲 运营周报\n\n周期：虚构周期\n\n版本：本地版\n\n## 本期复盘\n\n1 篇笔记，平均阅读 100，互动率 暂无数据。当前样本较少，先补充材料，暂不判断趋势。\n\n## 关键数据与数据依据\n\n虚构周期 共发布 1 篇笔记，观看量 100，互动率 暂无数据，收藏 0。\n\n封面点击率 0%，该值只作为指标事实。\n\n材料覆盖：可靠正文 0/1，可靠封面 0/1，另有 1 篇等待完成 OCR。\n\n可用笔记：1 · 累计阅读：100 · 累计互动：0 · 发布笔记数：1 篇 · 平均阅读数：100.0 · 互动率：暂无数据 · 封面点击率：0%\n\n## 本期内容表现\n\n本期全部 1 篇。\n\n### 同名笔记\n\n2026-09-01 · 阅读 100 · 互动 暂无数据 · TOP 内容\n\n**数据判断**：已证实事实：阅读 100，点赞 0，收藏 0，评论 暂无数据，互动率 暂无数据。账号平均阅读 100。\n\n**关注点**：已证实事实：本篇按阅读数进入当前周期 TOP 内容。标题共 4 字。材料不足：当前缺少可靠正文、可靠封面、完整正文图片 OCR。 OCR 状态：正文图片已经获得，OCR 尚未完整完成，正文结构保持关闭。 封面材料：缺少可靠封面，视觉结论保持关闭。 待验证假设：标题文本方向可以作为后续测试候选，需通过新内容数据验证。\n\n**下一篇建议**：待验证方向：先完成正文图片 OCR，再基于完整材料生成新分析。\n\n**选题方向**：标题候选：围绕《同名笔记》保留原主题，只测试一个可识别的文本变量，并用新内容数据验证。\n\n材料提示：材料等级 M3，允许分析 数据事实、标题文本观察\n\n## 候选问题内容\n\n暂无需要关注的问题内容。\n\n## 下周计划\n\n暂无可确认的分析。\n\n### 记录标题与指标候选方向\n\n要做什么：根据当前周期 TOP 内容的标题文本和真实指标记录待验证假设。排序只说明本期相对位置，后续需要新内容数据验证。\n\n看什么结果：每次只调整一个标题文本变量，并记录新内容表现\n\n### 补齐材料缺口\n\n要做什么：当前可靠正文 0/1，可靠封面 0/1。优先补齐材料后生成新报告，历史快照保持不变。\n\n看什么结果：先完成 1 篇正文图片 OCR\n\n### 逐项验证候选原因\n\n要做什么：标题、正文和视觉原因分开验证。缺少对应材料时保留为假设，不写成确定结论。\n\n看什么结果：标题用新内容数据验证，正文引用原文，视觉读取可靠图片\n"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/contentAnalysis",
+    "old": {
+      "type": "str",
+      "value": "已证实事实：本篇按阅读数进入当前周期 TOP 内容。标题共 4 字。材料不足：当前缺少可靠封面。 正文观察：已读取可靠正文，共 13 字，1 个非空段落；未检测到明确行动引导文本。 封面材料：缺少可靠封面，视觉结论保持关闭。 待验证假设：标题文本方向可以作为后续测试候选，需通过新内容数据验证。"
+    },
+    "new": {
+      "type": "str",
+      "value": "已证实事实：本篇按阅读数进入当前周期 TOP 内容。标题共 4 字。材料不足：当前缺少可靠正文、可靠封面、完整正文图片 OCR。 OCR 状态：正文图片已经获得，OCR 尚未完整完成，正文结构保持关闭。 封面材料：缺少可靠封面，视觉结论保持关闭。 待验证假设：标题文本方向可以作为后续测试候选，需通过新内容数据验证。"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/followUp",
+    "old": {
+      "type": "str",
+      "value": "待验证方向：保留标题文本候选，基于原文逐项核对主题、段落和行动引导，补充并确认可靠封面。"
+    },
+    "new": {
+      "type": "str",
+      "value": "待验证方向：先完成正文图片 OCR，再基于完整材料生成新分析。"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/hasContent",
+    "old": {
+      "type": "bool",
+      "value": true
+    },
+    "new": {
+      "type": "bool",
+      "value": false
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/allowedCapabilities/bodyCta",
+    "old": {
+      "type": "bool",
+      "value": true
+    },
+    "new": {
+      "type": "bool",
+      "value": false
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/allowedCapabilities/bodyEnding",
+    "old": {
+      "type": "bool",
+      "value": true
+    },
+    "new": {
+      "type": "bool",
+      "value": false
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/allowedCapabilities/bodyOpening",
+    "old": {
+      "type": "bool",
+      "value": true
+    },
+    "new": {
+      "type": "bool",
+      "value": false
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/allowedCapabilities/bodyStructure",
+    "old": {
+      "type": "bool",
+      "value": true
+    },
+    "new": {
+      "type": "bool",
+      "value": false
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/allowedCapabilities/bodyTheme",
+    "old": {
+      "type": "bool",
+      "value": true
+    },
+    "new": {
+      "type": "bool",
+      "value": false
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/allowedCapabilities/imageText",
+    "old": {
+      "type": "bool",
+      "value": true
+    },
+    "new": {
+      "type": "bool",
+      "value": false
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/blockedCapabilities/0",
+    "old": {
+      "type": "str",
+      "value": "coverVisual"
+    },
+    "new": {
+      "type": "str",
+      "value": "bodyTheme"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/blockedCapabilities/1",
+    "old": {
+      "type": "str",
+      "value": "jointContentAnalysis"
+    },
+    "new": {
+      "type": "str",
+      "value": "bodyStructure"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/blockedCapabilities/2",
+    "old": {
+      "type": "str",
+      "value": "causalAttribution"
+    },
+    "new": {
+      "type": "str",
+      "value": "bodyOpening"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/blockedCapabilities/3",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "bodyEnding"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/blockedCapabilities/4",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "bodyCta"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/blockedCapabilities/5",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "coverVisual"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/blockedCapabilities/6",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "imageText"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/blockedCapabilities/7",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "jointContentAnalysis"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/blockedCapabilities/8",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "causalAttribution"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/bodyOcrState",
+    "old": {
+      "type": "str",
+      "value": "complete"
+    },
+    "new": {
+      "type": "str",
+      "value": "partial"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/bodySource",
+    "old": {
+      "type": "str",
+      "value": "body_ocr"
+    },
+    "new": {
+      "type": "str",
+      "value": "none"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/coverState",
+    "old": {
+      "type": "str",
+      "value": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "candidate"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/hasEffectiveBody",
+    "old": {
+      "type": "bool",
+      "value": true
+    },
+    "new": {
+      "type": "bool",
+      "value": false
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/imageState",
+    "old": {
+      "type": "str",
+      "value": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "available"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/materialLevel",
+    "old": {
+      "type": "str",
+      "value": "M1"
+    },
+    "new": {
+      "type": "str",
+      "value": "M3"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/missingMaterials/0",
+    "old": {
+      "type": "str",
+      "value": "reliableCover"
+    },
+    "new": {
+      "type": "str",
+      "value": "reliableBody"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/missingMaterials/1",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "reliableCover"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/missingMaterials/2",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "completedBodyOcr"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/missingMaterials/3",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "verifiedCoverRole"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/materialEvidence/warnings/0",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "unmapped_ocr_trace"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/problemAnalysis",
+    "old": {
+      "type": "str",
+      "value": "已证实事实：本篇按阅读数进入当前周期 TOP 内容。阅读 100，点赞 0，收藏 0，评论 暂无数据，互动率 暂无数据。账号平均阅读 100。 材料不足：当前缺少可靠封面。 待验证假设：当前指标差异可能对应多个原因，标题、正文和视觉原因均需独立验证。"
+    },
+    "new": {
+      "type": "str",
+      "value": "已证实事实：本篇按阅读数进入当前周期 TOP 内容。阅读 100，点赞 0，收藏 0，评论 暂无数据，互动率 暂无数据。账号平均阅读 100。 材料不足：当前缺少可靠正文、可靠封面、完整正文图片 OCR。 待验证假设：当前指标差异可能对应多个原因，标题、正文和视觉原因均需独立验证。"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/suggestion",
+    "old": {
+      "type": "str",
+      "value": "待验证方向：先记录标题文本特征和指标差异；正文观察只引用已读取原文；补充可靠封面证据后再检查视觉维度。"
+    },
+    "new": {
+      "type": "str",
+      "value": "待验证方向：先记录标题文本特征和指标差异；补充可靠正文后再检查内容维度；补充可靠封面证据后再检查视觉维度。"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/allNotes/0/tags/1",
+    "old": {
+      "type": "str",
+      "value": "材料 M1"
+    },
+    "new": {
+      "type": "str",
+      "value": "材料 M3"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/keyData/summary",
+    "old": {
+      "type": "str",
+      "value": "虚构周期 共发布 1 篇笔记，观看量 100，互动率 暂无数据，收藏 0。\n\n封面点击率 0%，该值只作为指标事实。\n\n材料覆盖：可靠正文 1/1，可靠封面 0/1。"
+    },
+    "new": {
+      "type": "str",
+      "value": "虚构周期 共发布 1 篇笔记，观看量 100，互动率 暂无数据，收藏 0。\n\n封面点击率 0%，该值只作为指标事实。\n\n材料覆盖：可靠正文 0/1，可靠封面 0/1，另有 1 篇等待完成 OCR。"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/nextActions/1/description",
+    "old": {
+      "type": "str",
+      "value": "当前可靠正文 1/1，可靠封面 0/1。优先补齐材料后生成新报告，历史快照保持不变。"
+    },
+    "new": {
+      "type": "str",
+      "value": "当前可靠正文 0/1，可靠封面 0/1。优先补齐材料后生成新报告，历史快照保持不变。"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/nextActions/1/example",
+    "old": {
+      "type": "str",
+      "value": "确认正文来源和封面角色"
+    },
+    "new": {
+      "type": "str",
+      "value": "先完成 1 篇正文图片 OCR"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/contentAnalysis",
+    "old": {
+      "type": "str",
+      "value": "已证实事实：本篇按阅读数进入当前周期 TOP 内容。标题共 4 字。材料不足：当前缺少可靠封面。 正文观察：已读取可靠正文，共 13 字，1 个非空段落；未检测到明确行动引导文本。 封面材料：缺少可靠封面，视觉结论保持关闭。 待验证假设：标题文本方向可以作为后续测试候选，需通过新内容数据验证。"
+    },
+    "new": {
+      "type": "str",
+      "value": "已证实事实：本篇按阅读数进入当前周期 TOP 内容。标题共 4 字。材料不足：当前缺少可靠正文、可靠封面、完整正文图片 OCR。 OCR 状态：正文图片已经获得，OCR 尚未完整完成，正文结构保持关闭。 封面材料：缺少可靠封面，视觉结论保持关闭。 待验证假设：标题文本方向可以作为后续测试候选，需通过新内容数据验证。"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/followUp",
+    "old": {
+      "type": "str",
+      "value": "待验证方向：保留标题文本候选，基于原文逐项核对主题、段落和行动引导，补充并确认可靠封面。"
+    },
+    "new": {
+      "type": "str",
+      "value": "待验证方向：先完成正文图片 OCR，再基于完整材料生成新分析。"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/hasContent",
+    "old": {
+      "type": "bool",
+      "value": true
+    },
+    "new": {
+      "type": "bool",
+      "value": false
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/allowedCapabilities/bodyCta",
+    "old": {
+      "type": "bool",
+      "value": true
+    },
+    "new": {
+      "type": "bool",
+      "value": false
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/allowedCapabilities/bodyEnding",
+    "old": {
+      "type": "bool",
+      "value": true
+    },
+    "new": {
+      "type": "bool",
+      "value": false
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/allowedCapabilities/bodyOpening",
+    "old": {
+      "type": "bool",
+      "value": true
+    },
+    "new": {
+      "type": "bool",
+      "value": false
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/allowedCapabilities/bodyStructure",
+    "old": {
+      "type": "bool",
+      "value": true
+    },
+    "new": {
+      "type": "bool",
+      "value": false
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/allowedCapabilities/bodyTheme",
+    "old": {
+      "type": "bool",
+      "value": true
+    },
+    "new": {
+      "type": "bool",
+      "value": false
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/allowedCapabilities/imageText",
+    "old": {
+      "type": "bool",
+      "value": true
+    },
+    "new": {
+      "type": "bool",
+      "value": false
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/blockedCapabilities/0",
+    "old": {
+      "type": "str",
+      "value": "coverVisual"
+    },
+    "new": {
+      "type": "str",
+      "value": "bodyTheme"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/blockedCapabilities/1",
+    "old": {
+      "type": "str",
+      "value": "jointContentAnalysis"
+    },
+    "new": {
+      "type": "str",
+      "value": "bodyStructure"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/blockedCapabilities/2",
+    "old": {
+      "type": "str",
+      "value": "causalAttribution"
+    },
+    "new": {
+      "type": "str",
+      "value": "bodyOpening"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/blockedCapabilities/3",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "bodyEnding"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/blockedCapabilities/4",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "bodyCta"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/blockedCapabilities/5",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "coverVisual"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/blockedCapabilities/6",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "imageText"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/blockedCapabilities/7",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "jointContentAnalysis"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/blockedCapabilities/8",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "causalAttribution"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/bodyOcrState",
+    "old": {
+      "type": "str",
+      "value": "complete"
+    },
+    "new": {
+      "type": "str",
+      "value": "partial"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/bodySource",
+    "old": {
+      "type": "str",
+      "value": "body_ocr"
+    },
+    "new": {
+      "type": "str",
+      "value": "none"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/coverState",
+    "old": {
+      "type": "str",
+      "value": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "candidate"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/hasEffectiveBody",
+    "old": {
+      "type": "bool",
+      "value": true
+    },
+    "new": {
+      "type": "bool",
+      "value": false
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/imageState",
+    "old": {
+      "type": "str",
+      "value": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "available"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/materialLevel",
+    "old": {
+      "type": "str",
+      "value": "M1"
+    },
+    "new": {
+      "type": "str",
+      "value": "M3"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/missingMaterials/0",
+    "old": {
+      "type": "str",
+      "value": "reliableCover"
+    },
+    "new": {
+      "type": "str",
+      "value": "reliableBody"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/missingMaterials/1",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "reliableCover"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/missingMaterials/2",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "completedBodyOcr"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/missingMaterials/3",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "verifiedCoverRole"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/materialEvidence/warnings/0",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "str",
+      "value": "unmapped_ocr_trace"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "report-partial-ocr",
+    "entity": "view",
+    "field": "/complete/contentSnapshot/report/topNotes/0/tags/1",
+    "old": {
+      "type": "str",
+      "value": "材料 M1"
+    },
+    "new": {
+      "type": "str",
+      "value": "材料 M3"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "旧原文解析把可读 OCR 视为完整正文；新逐页证据显示部分失败，关闭正文/OCR 能力，报告材料覆盖及建议随之改变。用户已批准此展示影响。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "相同指标和原始 OCR 输入；两页中一页失败、角色未知；仅测试内替换纯报告计算器的证据读取，未接正式页"
+  },
+  {
+    "case_id": "excel-missing-year",
+    "entity": "view",
+    "field": "/notes/w-a~11~1source-row:2/private_messages",
+    "old": {
+      "type": "int",
+      "value": 0
+    },
+    "new": {
+      "type": "NoneType",
+      "value": null
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "允许无年份笔记后，未提供私信仍暴露旧默认 0 与新 NULL 的差异；属于本轮已批准的未知指标留空规则。 2026-10-02 用户对剩余五项推荐及提交推送回复“同意”；仅批准本条固定样本的合成行为，正式接入另批。",
+    "condition": "新虚构笔记、日期只有 09-01，私信省略"
+  },
+  {
+    "case_id": "excel-missing-year",
+    "entity": "view",
+    "field": "/notes/w-a~11~1source-row:2/publish_date",
+    "old": {
+      "type": "str",
+      "value": "2026-09-01"
+    },
+    "new": {
+      "type": "str",
+      "value": ""
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "用户已确认缺年份仍保留笔记、日期留空且不计入日期统计；不借旧日期猜年份，不改真实应用。",
+    "condition": "合法标题及其他输入、缺失年份或未提供日期；没有同名身份歧义，原始输入保留"
+  },
+  {
+    "case_id": "excel-missing-date",
+    "entity": "view",
+    "field": "/actions/0",
+    "old": {
+      "type": "str",
+      "value": "review"
+    },
+    "new": {
+      "type": "str",
+      "value": "insert"
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "用户已确认缺年份仍保留笔记、日期留空且不计入日期统计；不借旧日期猜年份，不改真实应用。",
+    "condition": "合法标题及其他输入、缺失年份或未提供日期；没有同名身份歧义，原始输入保留"
+  },
+  {
+    "case_id": "excel-missing-date",
+    "entity": "view",
+    "field": "/notes/w-a~11~1source-row:2",
+    "old": {
+      "type": "missing"
+    },
+    "new": {
+      "type": "dict",
+      "value": {
+        "account_id": 1,
+        "title": "虚构无日期",
+        "publish_date": "",
+        "publish_at": "",
+        "content_type": "",
+        "impressions": null,
+        "views": null,
+        "cover_click_rate": null,
+        "likes": 0,
+        "comments": null,
+        "saves": null,
+        "new_followers": null,
+        "shares": null,
+        "avg_view_duration": null,
+        "danmaku": null,
+        "is_hidden": 0,
+        "private_messages": null,
+        "content": "",
+        "topic": "",
+        "hook": "",
+        "cover_url": "",
+        "workspace_id": "w-a"
+      }
+    },
+    "approval_status": "accepted_synthetic",
+    "reason": "用户已确认缺年份仍保留笔记、日期留空且不计入日期统计；不借旧日期猜年份，不改真实应用。",
+    "condition": "合法标题及其他输入、缺失年份或未提供日期；没有同名身份歧义，原始输入保留"
+  }
+]

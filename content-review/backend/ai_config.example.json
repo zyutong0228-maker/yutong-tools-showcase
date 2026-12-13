@@ -1,0 +1,39 @@
+{
+  "providers": {
+    "deepseek": {
+      "base_url": "https://api.deepseek.com",
+      "api_key_env": "DEEPSEEK_API_KEY"
+    },
+    "kimi": {
+      "base_url": "https://api.moonshot.cn/v1",
+      "api_key_env": "KIMI_API_KEY"
+    }
+  },
+  "tasks": {
+    "dashboard_insight": {
+      "provider": "deepseek",
+      "model": "deepseek-v4-pro",
+      "fallback": "local_dashboard_rules"
+    },
+    "weekly_optimize": {
+      "provider": "deepseek",
+      "model": "deepseek-v4-pro",
+      "fallback": "local_weekly_report"
+    },
+    "title_rewrite": {
+      "provider": "deepseek",
+      "model": "deepseek-v4-flash",
+      "fallback": "local_title_rules"
+    },
+    "note_deep_analysis": {
+      "provider": "deepseek",
+      "model": "deepseek-v4-pro",
+      "fallback": "local_note_diagnosis"
+    },
+    "image_understanding": {
+      "provider": "kimi",
+      "model": "moonshot-v1-32k-vision-preview",
+      "fallback": "local_ocr_or_empty"
+    }
+  }
+}

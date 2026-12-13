@@ -1,0 +1,107 @@
+# 本地环境变量（私密配置统一用 ~/.fupan_env，项目内不存 Key）
+.env
+.env.local
+.env.*
+backend/accounts_config.json
+
+# 后端日志
+backend/server.log
+backend/*.log
+frontend/*.log
+*.log
+data/logs/
+
+# 数据库与本地运行数据
+*.db
+*.sqlite
+*.sqlite3
+data/database/
+data/backups/
+backend/data/
+backend/notes.db
+
+# 构建、缓存和临时输出
+# output/ 下仅跟踪指定的评审/重设计交付物，其余仍忽略
+output/*
+!output/
+!output/2026-09-08-architecture-review-and-refactor-plan.md
+!output/matrix-actions-redesign-preview.html
+!output/matrix-actions-redesign-variant-a.png
+!output/matrix-actions-redesign-variant-b.png
+!output/matrix-actions-redesign-variant-c.png
+!output/matrix-actions-redesign-full.png
+!output/matrix-actions-real-after.png
+!output/matrix-actions-real-after-mobile.png
+05_发送给ChatGPT/
+.playwright-cli/
+.pytest_cache/
+
+# 历史打包与评审交付物
+*.zip
+gemini-ui-review-package/
+gemini-web-upload/
+gemini-web-upload-safe-ui-only/
+gpt-review-package_*/
+
+# 截图和一次性验证产物
+/*.png
+/screenshots_p185/
+/周报素材截图/
+/p*_results.txt
+/p*_screenshots.py
+/screenshot*.py
+/screenshot*.js
+/screenshot*.cjs
+/verify_*.py
+/verify_*.txt
+/test_*.py
+/final_acceptance*.py
+/final_acceptance*.json
+/layout_check.json
+/check_small_samples.py
+/run_*screenshots.sh
+**/p*_screenshots.py
+**/round*_screenshots.py
+**/screenshot*.py
+**/screenshot*.js
+**/screenshot*.cjs
+**/verify_*.py
+**/test_*.py
+# Backend tests live in backend/tests/ and must be tracked without git add -f.
+!backend/tests/test_*.py
+**/debug_compare*
+**/capture_*.cjs
+**/check_layout.cjs
+**/*make_contact_sheet.py
+**/*extra_verify.py
+**/.frontend.pid
+backend/深度分析/
+
+# 操作系统
+.DS_Store
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# 本机工具状态
+.claude/settings.local.json
+.impeccable/
+frontend/.agents/
+frontend/.claude/
+stitch_ref/
+
+# 历史视觉归档
+复盘神器_按页面看迭代_清晰版_20260606/
+
+# Local Phase 3 active database pointer (never shared across machines).
+/data/phase3-runtime.json

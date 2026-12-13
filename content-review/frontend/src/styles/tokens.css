@@ -1,0 +1,73 @@
+/*
+ * 设计令牌（2026-11 改版，方向 A“安静的专业工具”）。
+ * 只定义 --ui-* 变量，不写任何元素选择器，所以引入它不会改变现有页面。
+ * 页面在改版时逐页改用这些变量和 components/ui 里的组件。
+ */
+/* 思源黑体裁剪版，一个文件包含所有粗细；只有用到 --ui-font 的元素才会下载它 */
+@font-face {
+  font-family: "Noto Sans SC";
+  src: url("../assets/fonts/NotoSansSC-subset.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* 颜色：墨色是唯一的强调色；蓝色只给链接和选中；红绿只表示涨跌和对错 */
+  --ui-bg: #f6f7f9;
+  --ui-panel: #ffffff;
+  --ui-sunk: #eceef2;
+  --ui-ink: #15181e;
+  --ui-ink-2: #525a68;
+  --ui-ink-3: #8a919d;
+  --ui-ink-4: #b4bac4;
+  --ui-line: #e5e7eb;
+  --ui-line-2: #eef0f3;
+  --ui-line-strong: #cfd3da;
+  --ui-blue: #2f66f6;
+  --ui-blue-soft: #edf2ff;
+  --ui-down: #c8433d;
+  --ui-down-soft: #fbeceb;
+  --ui-up: #1d8f5a;
+  --ui-up-soft: #e8f5ee;
+  --ui-rise: #c8433d;
+  --ui-fall: #1d8f5a;
+  --ui-warn: #a8670b;
+  --ui-warn-soft: #fdf3e1;
+  --ui-warn-dot: #d99a2b;
+
+  /* 字：思源黑体，缺字时退回系统字体；数字等宽对齐 */
+  --ui-font: "Noto Sans SC", -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --ui-weight-regular: 400;
+  --ui-weight-medium: 500;
+  --ui-weight-bold: 700;
+  --ui-text-xs: 11.5px;
+  --ui-text-sm: 12.5px;
+  --ui-text-md: 14px;
+  --ui-text-lg: 15px;
+  --ui-text-xl: 20px;
+  --ui-text-2xl: 22px;
+  --ui-text-num: 26px;
+
+  /* 圆角、阴影 */
+  --ui-radius-sm: 6px;
+  --ui-radius-md: 8px;
+  --ui-radius-lg: 12px;
+  --ui-radius-xl: 14px;
+  --ui-shadow-pop: 0 8px 24px -6px rgba(16, 24, 40, 0.16), 0 2px 6px rgba(16, 24, 40, 0.06);
+  --ui-shadow-dialog: 0 24px 60px -12px rgba(16, 24, 40, 0.28);
+  --ui-shadow-toast: 0 8px 20px -10px rgba(16, 24, 40, 0.25);
+  --ui-focus-ring: 0 0 0 3px rgba(21, 24, 30, 0.08);
+
+  /* 层级：从下到上六档 */
+  --ui-z-raised: 1;
+  --ui-z-sticky: 10;
+  --ui-z-dropdown: 20;
+  --ui-z-popover: 30;
+  --ui-z-dialog: 40;
+  --ui-z-toast: 50;
+
+  /* 动效：只表示状态变化 */
+  --ui-ease: cubic-bezier(0.25, 1, 0.5, 1);
+  --ui-duration: 150ms;
+}

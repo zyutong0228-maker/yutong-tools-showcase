@@ -1,0 +1,11 @@
+// 改版后的公共组件入口（B1）。页面在 B2 之后逐页改用这些组件。
+export { default as Button, Spinner } from './Button.jsx'
+export { default as Icon, ICON_NAMES } from './Icons.jsx'
+export { SegmentedControl, ChipToggleGroup, Tabs, tabPanelProps } from './Choice.jsx'
+export { Field, TextInput, TextArea, SearchInput, Checkbox, Radio, DropZone } from './Form.jsx'
+export { Select, MoreMenu } from './Select.jsx'
+export { Dialog, Drawer, useDismiss, useModal } from './Overlay.jsx'
+export { ToastProvider, useToast } from './Toast.jsx'
+export { NumberBadge, Delta, MetricStrip, StatusDot, Pagination, Banner, ProgressBar, Skeleton, EmptyState, HelpPopover } from './Display.jsx'
+export { pageWindow } from './pagination.js'
+export { default as PageHeader } from './PageHeader.jsx'

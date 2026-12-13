@@ -1,0 +1,32 @@
+---笔记START---
+标题: 路线选择记录
+链接: https://www.xiaohongshu.com/explore/imagefixture001
+发布时间: 07-15
+内容类型: 普通图文
+正文:
+【页面描述】
+
+【话题标签】
+#学习规划 #路线选择
+
+【封面 OCR】
+[未执行]
+
+【正文图片 OCR】
+[未执行]
+
+【采集状态】
+页面描述: 只有话题标签
+话题标签: 有
+封面图: 有
+封面 OCR: 未执行
+正文图片 OCR: 未执行
+图片数量: 5
+内容完整度: 不完整
+
+封面: https://sns-webpic-qc.xhscdn.com/202608031636/a1/spectrum/cover!nd_dft_wlteh_webp_3?imageView2=2&w=1080
+图片2: https://sns-webpic-qc.xhscdn.com/202608031636/a2/spectrum/page2!nd_dft_wlteh_webp_3?imageView2=2&w=1080
+图片3: https://sns-webpic-qc.xhscdn.com/202608031636/a3/spectrum/page3!nd_dft_wlteh_webp_3?imageView2=2&w=1080
+图片4: https://sns-webpic-qc.xhscdn.com/202608031636/a4/spectrum/page4!nd_dft_wlteh_webp_3?imageView2=2&w=1080
+图片5: https://sns-webpic-qc.xhscdn.com/202608031636/a5/spectrum/page5!nd_dft_wlteh_webp_3?imageView2=2&w=1080
+---笔记END---

@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-primary: #1890ff;
+    --color-primary-light: #e6f7ff;
+    --color-primary-hover: #147ad5;
+    --color-success: #52c41a;
+    --color-success-light: #f6ffed;
+    --color-warning: #f59f00;
+    --color-warning-light: #fff9db;
+    --color-danger: #f5222d;
+    --color-danger-light: #fff1f0;
+    --color-purple: #9333ea;
+    --color-purple-light: #f3e8ff;
+
+    --color-text-primary: #1a1d23;
+    --color-text-secondary: #495057;
+    --color-text-muted: #868e96;
+    --color-text-placeholder: #adb5bd;
+
+    --color-border: #f0f0f0;
+    --color-border-strong: #e9ecef;
+    --color-surface: #f5f6fa;
+    --color-elevated: #ffffff;
+
+    --shadow-1: 0 1px 3px rgba(0,0,0,0.04);
+    --shadow-2: 0 4px 12px rgba(0,0,0,0.06);
+    --shadow-3: 0 8px 24px rgba(0,0,0,0.08);
+
+    --radius-sm: 8px;
+    --radius-md: 10px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+  }
+
+  body {
+    font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f8f9fa;
+    color: var(--color-text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+}

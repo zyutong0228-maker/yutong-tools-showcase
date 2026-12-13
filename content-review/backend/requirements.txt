@@ -1,0 +1,23 @@
+# 版本已锁定为 backend/venv 中验证通过的版本（此前只有 >= 下限，重装会静默升级）。
+# 升级某个依赖：改下面的版本号即可，下次运行 ./scripts/verify.sh 或 启动.command 时
+# 会自动检测变化并重装（见 scripts/_env.sh）。
+fastapi==0.128.8
+uvicorn[standard]==0.39.0
+pandas==2.3.3
+openpyxl==3.1.5
+openai==2.38.0
+pydantic==2.13.4
+python-multipart==0.0.20
+Pillow==11.3.0
+urllib3==2.6.3
+httpx==0.28.1
+
+# Optional macOS-only OCR support（截图导入 OCR 用，装不上可跳过）:
+# pyobjc-framework-Vision==11.1
+# pyobjc-framework-Quartz==11.1
+
+# Phase 3 per-user password hashing (project venv only).
+argon2-cffi==25.1.0
+argon2-cffi-bindings==25.1.0
+cffi==2.0.0
+pycparser==2.23

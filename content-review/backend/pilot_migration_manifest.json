@@ -1,0 +1,71 @@
+{
+  "format_version": 1,
+  "migrations": [
+    {
+      "version": 1,
+      "name": "create_migration_metadata",
+      "ledger_algorithm": "legacy-name-v1",
+      "implementation": {
+        "module": "db_migrations",
+        "function": "_create_migration_metadata",
+        "sha256": "827d72a80501663eac35557ee98a97ebe2cf3a1a848aac2ed137bfabc6d17d8a"
+      },
+      "dependencies": {}
+    },
+    {
+      "version": 2,
+      "name": "create_report_history",
+      "ledger_algorithm": "legacy-name-v1",
+      "implementation": {
+        "module": "db_migrations",
+        "function": "_create_report_history",
+        "sha256": "3a9108c8e80f3077ff4fc551a40b64636107e4e062fcb8ce564f85cf164acedc"
+      },
+      "dependencies": {}
+    },
+    {
+      "version": 3,
+      "name": "create_identity_foundation",
+      "ledger_algorithm": "content-v1",
+      "implementation": {
+        "module": "pilot_schema",
+        "function": "create_identity_foundation",
+        "sha256": "e7c51b8431f5a39dd16d638fd41daef3b54ef784a8af3661a2ddcf219a76f1e9"
+      },
+      "dependencies": {}
+    },
+    {
+      "version": 4,
+      "name": "create_metric_observations",
+      "ledger_algorithm": "content-v1",
+      "implementation": {
+        "module": "pilot_schema",
+        "function": "create_metric_observations",
+        "sha256": "605954aea181b29c824b061bda96351923c93d311fe76d8174892cefe03db60b"
+      },
+      "dependencies": {}
+    },
+    {
+      "version": 5,
+      "name": "create_material_versions",
+      "ledger_algorithm": "content-v1",
+      "implementation": {
+        "module": "pilot_schema",
+        "function": "create_material_versions",
+        "sha256": "685a26e0e1cc355dbbc6a0858efcc859ce4f4ea1e0ac022f1cd9dccb3e16e740"
+      },
+      "dependencies": {}
+    },
+    {
+      "version": 6,
+      "name": "create_import_protocol",
+      "ledger_algorithm": "content-v1",
+      "implementation": {
+        "module": "pilot_schema",
+        "function": "create_import_protocol",
+        "sha256": "89db247ad2f39f951de7ad8f5fde68a8eba7dba865d24d28b4b49383b0b954e9"
+      },
+      "dependencies": {}
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "format_version": 1,
+  "migrations": [
+    {
+      "version": 1,
+      "name": "create_migration_metadata",
+      "ledger_algorithm": "legacy-name-v1",
+      "implementation": {
+        "module": "db_migrations",
+        "function": "_create_migration_metadata",
+        "sha256": "827d72a80501663eac35557ee98a97ebe2cf3a1a848aac2ed137bfabc6d17d8a"
+      },
+      "dependencies": {}
+    },
+    {
+      "version": 2,
+      "name": "create_report_history",
+      "ledger_algorithm": "legacy-name-v1",
+      "implementation": {
+        "module": "db_migrations",
+        "function": "_create_report_history",
+        "sha256": "3a9108c8e80f3077ff4fc551a40b64636107e4e062fcb8ce564f85cf164acedc"
+      },
+      "dependencies": {}
+    },
+    {
+      "version": 3,
+      "name": "create_identity_foundation",
+      "ledger_algorithm": "content-v1",
+      "implementation": {
+        "module": "pilot_schema",
+        "function": "create_identity_foundation",
+        "sha256": "e7c51b8431f5a39dd16d638fd41daef3b54ef784a8af3661a2ddcf219a76f1e9"
+      },
+      "dependencies": {}
+    },
+    {
+      "version": 4,
+      "name": "create_metric_observations",
+      "ledger_algorithm": "content-v1",
+      "implementation": {
+        "module": "pilot_schema",
+        "function": "create_metric_observations",
+        "sha256": "605954aea181b29c824b061bda96351923c93d311fe76d8174892cefe03db60b"
+      },
+      "dependencies": {}
+    },
+    {
+      "version": 5,
+      "name": "create_material_versions",
+      "ledger_algorithm": "content-v1",
+      "implementation": {
+        "module": "pilot_schema",
+        "function": "create_material_versions",
+        "sha256": "685a26e0e1cc355dbbc6a0858efcc859ce4f4ea1e0ac022f1cd9dccb3e16e740"
+      },
+      "dependencies": {}
+    },
+    {
+      "version": 6,
+      "name": "create_import_protocol",
+      "ledger_algorithm": "content-v1",
+      "implementation": {
+        "module": "pilot_schema",
+        "function": "create_import_protocol",
+        "sha256": "89db247ad2f39f951de7ad8f5fde68a8eba7dba865d24d28b4b49383b0b954e9"
+      },
+      "dependencies": {}
+    },
+    {
+      "version": 7,
+      "name": "create_application_auth",
+      "ledger_algorithm": "content-v1",
+      "implementation": {
+        "module": "application_migrations",
+        "function": "create_application_auth",
+        "sha256": "61fc6d66eb0aa75e11d8bb985f48ddec83531264452595f7629190bc644a0a91"
+      },
+      "dependencies": {
+        "pilot_schema.py": "e221541e190a845536eb531fe674c776dbe79278fdf7fb157720064af4fc2baa"
+      }
+    },
+    {
+      "version": 8,
+      "name": "create_application_scope",
+      "ledger_algorithm": "content-v1",
+      "implementation": {
+        "module": "application_migrations",
+        "function": "create_application_scope",
+        "sha256": "89352ee5f05ba3c8356463de8574b4f0f0b809d606955444d8744c8c72118078"
+      },
+      "dependencies": {}
+    },
+    {
+      "version": 9,
+      "name": "create_material_confirmation",
+      "ledger_algorithm": "content-v1",
+      "implementation": {
+        "module": "application_migrations",
+        "function": "create_material_confirmation",
+        "sha256": "9cc4235780882d9e7104116b045668e97e9bb27d340c3244db7e451b5e922d65"
+      },
+      "dependencies": {}
+    },
+    {
+      "version": 10,
+      "name": "create_generation_tasks",
+      "ledger_algorithm": "content-v1",
+      "implementation": {
+        "module": "generation_schema",
+        "function": "create_generation_tasks",
+        "sha256": "9b317df074b6201d12c33fb4fb620937b319dd2e1f59acd8e475b8d40ff4d1b7"
+      },
+      "dependencies": {}
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+---笔记START---
+标题: 日期地区拆分样本
+链接: https://www.xiaohongshu.com/explore/fixture20260721
+发布时间: 07-21 广东
+内容类型: 普通图文
+正文:
+【页面描述】
+这是一段脱敏 fixture 正文。
+
+【话题标签】
+#测试
+
+【封面 OCR】
+[未执行]
+
+【正文图片 OCR】
+[未执行]
+
+【采集状态】
+页面描述: 有
+话题标签: 有
+封面图: 有
+封面 OCR: 未执行
+正文图片 OCR: 未执行
+图片数量: 3
+内容完整度: 完整
+
+封面: https://img.example/cover.jpg
+图片2: https://img.example/body-2.jpg
+图片3: https://img.example/body-3.jpg
+---笔记END---

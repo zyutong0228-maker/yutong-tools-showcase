@@ -1,0 +1,49 @@
+/* Report history still uses the original task notice and retry action. */
+.weekly-task-notice:where(:not(.ui-banner)) { display: flex; align-items: center; gap: 12px; max-width: 1304px; margin: 0 auto 20px; padding: 12px 16px; background: #edf5ff; border: 1px solid #dce8f8; border-radius: 10px; color: #354b68; font-size: 13px; line-height: 1.6; overflow-wrap: anywhere; }
+.weekly-task-notice:where(:not(.ui-banner)).is-warning { background: #fff8ed; border-color: #efdfc7; }
+.weekly-task-actions:where(:not(.ui-banner__actions)) { display: flex; gap: 8px; flex-shrink: 0; }
+.weekly-task-actions:where(:not(.ui-banner__actions)) button { border: 1px solid #cedbed; border-radius: 7px; background: transparent; padding: 5px 12px; color: #285b9c; font: inherit; cursor: pointer; }
+.weekly-task-actions:where(:not(.ui-banner__actions)) button:hover { background: #ffffff80; border-color: #9dbce7; }
+.weekly-task-actions:where(:not(.ui-banner__actions)) button:focus-visible { outline: 2px solid #1677ff; outline-offset: 3px; }
+
+.weekly-task-notice:where(.ui-banner) {
+  align-items: center;
+  gap: 12px;
+  max-width: 1304px;
+  margin: 0 auto 16px;
+  border: 1px solid var(--ui-line);
+  overflow-wrap: anywhere;
+}
+.weekly-task-notice.is-warning:where(.ui-banner) { border-color: var(--ui-warn); }
+.weekly-task-icon { flex: none; align-self: flex-start; margin-top: 3px; color: var(--ui-ink-3); }
+.weekly-task-success-dot { width: 6px; height: 6px; margin-top: 8px; border-radius: 50%; background: var(--ui-up); }
+.weekly-task-copy { flex: 1; min-width: 0; }
+.weekly-task-copy strong { margin-right: 10px; color: var(--ui-ink); font-weight: var(--ui-weight-bold); }
+.weekly-task-copy > span { color: var(--ui-ink-2); }
+.weekly-task-copy p { margin: 4px 0 0; font-size: 12px; }
+.weekly-task-copy .ui-progress { max-width: 480px; margin-top: 8px; }
+.weekly-task-actions:where(.ui-banner__actions) { align-items: center; flex-wrap: wrap; }
+.matrix-report-modern > .weekly-task-inline { max-width: none; margin: -4px 0 20px; border-color: var(--ui-down); }
+.weekly-task-inline .weekly-task-copy strong { color: var(--ui-down); }
+.weekly-task-inline .weekly-task-copy > span { color: var(--ui-ink-2); }
+.weekly-task-inline .weekly-task-copy .weekly-task-failure-reason { color: var(--ui-down); }
+.weekly-task-inline .weekly-task-actions:where(.ui-banner__actions) { align-self: center; }
+.weekly-saved-status { display: inline-flex; align-items: center; align-self: center; margin-right: 6px; color: var(--ui-up); font-size: 12px; font-weight: var(--ui-weight-regular); white-space: nowrap; }
+.weekly-task-history summary { cursor: pointer; color: #526b89; font-weight: 600; }
+.weekly-task-history-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid #e7edf5; }
+.weekly-task-history-row:last-child { border-bottom: 0; }
+.weekly-task-history-row p { margin: 3px 0; }
+
+@media (max-width: 900px) {
+  .weekly-task-notice:where(.ui-banner) { align-items: flex-start; flex-wrap: wrap; }
+  .weekly-task-copy > span { display: block; }
+  .weekly-task-copy strong { display: block; margin: 0 0 3px; }
+  .weekly-task-actions:where(.ui-banner__actions) { width: 100%; margin-left: 0; }
+  .matrix-report-modern > .weekly-task-inline { margin-bottom: 18px; }
+  .weekly-task-inline .weekly-task-actions:where(.ui-banner__actions) { width: auto; }
+}
+
+@media (max-width: 800px) {
+  .weekly-task-notice:where(:not(.ui-banner)) { flex-wrap: wrap; }
+  .weekly-task-history-row { flex-wrap: wrap; }
+}

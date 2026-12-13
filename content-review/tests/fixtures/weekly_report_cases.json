@@ -1,0 +1,2138 @@
+[
+  {
+    "id": "empty",
+    "notes": [],
+    "settings": {
+      "timeRange": "week",
+      "customStart": "",
+      "customEnd": "",
+      "includeNotes": true,
+      "includeProblemNotes": true,
+      "includeDetail": true,
+      "includeActions": true,
+      "tone": "direct"
+    }
+  },
+  {
+    "id": "one",
+    "notes": [
+      {
+        "title": "空材料",
+        "content": "",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 1,
+        "account_id": 1,
+        "publish_date": "2026-09-23",
+        "publishDate": "2026-09-23",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": null,
+        "cover_click_rate": 0,
+        "material_source_evidence": {}
+      }
+    ],
+    "settings": {
+      "timeRange": "week",
+      "customStart": "",
+      "customEnd": "",
+      "includeNotes": true,
+      "includeProblemNotes": true,
+      "includeDetail": true,
+      "includeActions": true,
+      "tone": "direct"
+    }
+  },
+  {
+    "id": "four",
+    "notes": [
+      {
+        "title": "空材料",
+        "content": "",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 1,
+        "account_id": 1,
+        "publish_date": "2026-09-23",
+        "publishDate": "2026-09-23",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": null,
+        "cover_click_rate": 0,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "旧正文",
+        "content": "这是一段真实的旧版正文，包含完整的自然语言表达。",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 2,
+        "account_id": 1,
+        "publish_date": "2026-09-24",
+        "publishDate": "2026-09-24",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "只有标签",
+        "content": "#五年级 #数学 #学习方法",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 3,
+        "account_id": 1,
+        "publish_date": "2026-09-25",
+        "publishDate": "2026-09-25",
+        "views": 800,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.99,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "页面正文",
+        "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 4,
+        "account_id": 1,
+        "publish_date": "2026-09-26",
+        "publishDate": "2026-09-26",
+        "views": 600,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 1.2,
+        "material_source_evidence": {}
+      }
+    ],
+    "settings": {
+      "timeRange": "week",
+      "customStart": "",
+      "customEnd": "",
+      "includeNotes": true,
+      "includeProblemNotes": true,
+      "includeDetail": true,
+      "includeActions": true,
+      "tone": "direct"
+    }
+  },
+  {
+    "id": "all_materials",
+    "notes": [
+      {
+        "title": "空材料",
+        "content": "",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 1,
+        "account_id": 1,
+        "publish_date": "2026-09-23",
+        "publishDate": "2026-09-23",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": null,
+        "cover_click_rate": 0,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "旧正文",
+        "content": "这是一段真实的旧版正文，包含完整的自然语言表达。",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 2,
+        "account_id": 1,
+        "publish_date": "2026-09-24",
+        "publishDate": "2026-09-24",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "只有标签",
+        "content": "#五年级 #数学 #学习方法",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 3,
+        "account_id": 1,
+        "publish_date": "2026-09-25",
+        "publishDate": "2026-09-25",
+        "views": 800,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.99,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "页面正文",
+        "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 4,
+        "account_id": 1,
+        "publish_date": "2026-09-26",
+        "publishDate": "2026-09-26",
+        "views": 600,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 1.2,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "正文标签",
+        "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。\n\n【话题标签】\n#五年级 #数学",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 5,
+        "account_id": 1,
+        "publish_date": "2026-09-27",
+        "publishDate": "2026-09-27",
+        "views": 500,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": null,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "正文可靠封面",
+        "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。",
+        "content_type": "图文",
+        "cover_url": "https://img.example/cover.jpg",
+        "id": 6,
+        "account_id": 1,
+        "publish_date": "2026-09-28",
+        "publishDate": "2026-09-28",
+        "views": 10,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0,
+        "material_source_evidence": {
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "封面文字",
+        "content": "【封面 OCR】\n五年级数学提分清单",
+        "content_type": "图文",
+        "cover_url": "https://img.example/cover.jpg",
+        "id": 7,
+        "account_id": 1,
+        "publish_date": "2026-09-29",
+        "publishDate": "2026-09-29",
+        "views": 5,
+        "likes": 2,
+        "saves": 0,
+        "comments": null,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "图片正文",
+        "content": "【正文图片 OCR】\n第一步检查计算习惯。第二步整理错题。第三步复盘原因。",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 8,
+        "account_id": 1,
+        "publish_date": "2026-09-23",
+        "publishDate": "2026-09-23",
+        "views": 1,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.99,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg"
+          ]
+        }
+      },
+      {
+        "title": "OCR 未执行",
+        "content": "【页面描述】\n[未识别正文]\n\n【封面 OCR】\n[未执行]\n\n【正文图片 OCR】\n图片1：[未执行]\n图片2：[未执行]",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 9,
+        "account_id": 1,
+        "publish_date": "2026-09-24",
+        "publishDate": "2026-09-24",
+        "views": 0,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 1.2,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg"
+          ]
+        }
+      },
+      {
+        "title": "长文待 OCR",
+        "content": "【页面描述】\n\n【话题标签】\n#数学\n\n【正文图片 OCR】\n[未执行]",
+        "content_type": "长文",
+        "cover_url": "https://img.example/candidate.jpg",
+        "id": 10,
+        "account_id": 1,
+        "publish_date": "2026-09-25",
+        "publishDate": "2026-09-25",
+        "views": null,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": null,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg"
+          ]
+        }
+      },
+      {
+        "title": "OCR 部分完成",
+        "content": "【正文图片 OCR】\n图片1：第一部分讲计算习惯。\n图片2：[识别失败]\n图片3：[未执行]",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 11,
+        "account_id": 1,
+        "publish_date": "2026-09-26",
+        "publishDate": "2026-09-26",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg",
+            "https://img.example/body-3.jpg"
+          ]
+        }
+      },
+      {
+        "title": "OCR 完整",
+        "content": "【正文图片 OCR】\n图片1：先描述孩子经常出现的计算错误。\n图片2：再给出三个可以执行的检查步骤。",
+        "content_type": "长文",
+        "cover_url": "https://img.example/cover.jpg",
+        "id": 12,
+        "account_id": 1,
+        "publish_date": "2026-09-27",
+        "publishDate": "2026-09-27",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg"
+          ],
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "无封面",
+        "content": "这是一段可以分析的正文。",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 13,
+        "account_id": 1,
+        "publish_date": "2026-09-28",
+        "publishDate": "2026-09-28",
+        "views": 800,
+        "likes": 2,
+        "saves": 0,
+        "comments": null,
+        "cover_click_rate": 0.99,
+        "material_source_evidence": {
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "候选首图",
+        "content": "这是一段可以分析的正文。",
+        "content_type": "图文",
+        "cover_url": "https://img.example/candidate.jpg",
+        "id": 14,
+        "account_id": 1,
+        "publish_date": "2026-09-29",
+        "publishDate": "2026-09-29",
+        "views": 600,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 1.2,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "混合图片",
+        "content": "这是一段可以分析的正文。",
+        "content_type": "图文",
+        "cover_url": "https://img.example/a.jpg|https://img.example/b.jpg|https://img.example/icon.png",
+        "id": 15,
+        "account_id": 1,
+        "publish_date": "2026-09-23",
+        "publishDate": "2026-09-23",
+        "views": 500,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": null,
+        "material_source_evidence": {
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "只有状态",
+        "content": "【采集状态】\n已获得页面信息，OCR待处理",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 16,
+        "account_id": 1,
+        "publish_date": "2026-09-24",
+        "publishDate": "2026-09-24",
+        "views": 10,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "历史格式",
+        "content": "页面正文：孩子做题速度慢，先记录每道题的耗时，再定位卡点。",
+        "content_type": "",
+        "cover_url": "",
+        "id": 17,
+        "account_id": 1,
+        "publish_date": "2026-09-25",
+        "publishDate": "2026-09-25",
+        "views": 5,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {}
+      }
+    ],
+    "settings": {
+      "timeRange": "week",
+      "customStart": "",
+      "customEnd": "",
+      "includeNotes": true,
+      "includeProblemNotes": true,
+      "includeDetail": true,
+      "includeActions": true,
+      "tone": "direct"
+    }
+  },
+  {
+    "id": "modules_off",
+    "notes": [
+      {
+        "title": "空材料",
+        "content": "",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 1,
+        "account_id": 1,
+        "publish_date": "2026-09-23",
+        "publishDate": "2026-09-23",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": null,
+        "cover_click_rate": 0,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "旧正文",
+        "content": "这是一段真实的旧版正文，包含完整的自然语言表达。",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 2,
+        "account_id": 1,
+        "publish_date": "2026-09-24",
+        "publishDate": "2026-09-24",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "只有标签",
+        "content": "#五年级 #数学 #学习方法",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 3,
+        "account_id": 1,
+        "publish_date": "2026-09-25",
+        "publishDate": "2026-09-25",
+        "views": 800,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.99,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "页面正文",
+        "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 4,
+        "account_id": 1,
+        "publish_date": "2026-09-26",
+        "publishDate": "2026-09-26",
+        "views": 600,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 1.2,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "正文标签",
+        "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。\n\n【话题标签】\n#五年级 #数学",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 5,
+        "account_id": 1,
+        "publish_date": "2026-09-27",
+        "publishDate": "2026-09-27",
+        "views": 500,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": null,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "正文可靠封面",
+        "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。",
+        "content_type": "图文",
+        "cover_url": "https://img.example/cover.jpg",
+        "id": 6,
+        "account_id": 1,
+        "publish_date": "2026-09-28",
+        "publishDate": "2026-09-28",
+        "views": 10,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0,
+        "material_source_evidence": {
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "封面文字",
+        "content": "【封面 OCR】\n五年级数学提分清单",
+        "content_type": "图文",
+        "cover_url": "https://img.example/cover.jpg",
+        "id": 7,
+        "account_id": 1,
+        "publish_date": "2026-09-29",
+        "publishDate": "2026-09-29",
+        "views": 5,
+        "likes": 2,
+        "saves": 0,
+        "comments": null,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "图片正文",
+        "content": "【正文图片 OCR】\n第一步检查计算习惯。第二步整理错题。第三步复盘原因。",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 8,
+        "account_id": 1,
+        "publish_date": "2026-09-23",
+        "publishDate": "2026-09-23",
+        "views": 1,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.99,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg"
+          ]
+        }
+      },
+      {
+        "title": "OCR 未执行",
+        "content": "【页面描述】\n[未识别正文]\n\n【封面 OCR】\n[未执行]\n\n【正文图片 OCR】\n图片1：[未执行]\n图片2：[未执行]",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 9,
+        "account_id": 1,
+        "publish_date": "2026-09-24",
+        "publishDate": "2026-09-24",
+        "views": 0,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 1.2,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg"
+          ]
+        }
+      },
+      {
+        "title": "长文待 OCR",
+        "content": "【页面描述】\n\n【话题标签】\n#数学\n\n【正文图片 OCR】\n[未执行]",
+        "content_type": "长文",
+        "cover_url": "https://img.example/candidate.jpg",
+        "id": 10,
+        "account_id": 1,
+        "publish_date": "2026-09-25",
+        "publishDate": "2026-09-25",
+        "views": null,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": null,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg"
+          ]
+        }
+      },
+      {
+        "title": "OCR 部分完成",
+        "content": "【正文图片 OCR】\n图片1：第一部分讲计算习惯。\n图片2：[识别失败]\n图片3：[未执行]",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 11,
+        "account_id": 1,
+        "publish_date": "2026-09-26",
+        "publishDate": "2026-09-26",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg",
+            "https://img.example/body-3.jpg"
+          ]
+        }
+      },
+      {
+        "title": "OCR 完整",
+        "content": "【正文图片 OCR】\n图片1：先描述孩子经常出现的计算错误。\n图片2：再给出三个可以执行的检查步骤。",
+        "content_type": "长文",
+        "cover_url": "https://img.example/cover.jpg",
+        "id": 12,
+        "account_id": 1,
+        "publish_date": "2026-09-27",
+        "publishDate": "2026-09-27",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg"
+          ],
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "无封面",
+        "content": "这是一段可以分析的正文。",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 13,
+        "account_id": 1,
+        "publish_date": "2026-09-28",
+        "publishDate": "2026-09-28",
+        "views": 800,
+        "likes": 2,
+        "saves": 0,
+        "comments": null,
+        "cover_click_rate": 0.99,
+        "material_source_evidence": {
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "候选首图",
+        "content": "这是一段可以分析的正文。",
+        "content_type": "图文",
+        "cover_url": "https://img.example/candidate.jpg",
+        "id": 14,
+        "account_id": 1,
+        "publish_date": "2026-09-29",
+        "publishDate": "2026-09-29",
+        "views": 600,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 1.2,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "混合图片",
+        "content": "这是一段可以分析的正文。",
+        "content_type": "图文",
+        "cover_url": "https://img.example/a.jpg|https://img.example/b.jpg|https://img.example/icon.png",
+        "id": 15,
+        "account_id": 1,
+        "publish_date": "2026-09-23",
+        "publishDate": "2026-09-23",
+        "views": 500,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": null,
+        "material_source_evidence": {
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "只有状态",
+        "content": "【采集状态】\n已获得页面信息，OCR待处理",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 16,
+        "account_id": 1,
+        "publish_date": "2026-09-24",
+        "publishDate": "2026-09-24",
+        "views": 10,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "历史格式",
+        "content": "页面正文：孩子做题速度慢，先记录每道题的耗时，再定位卡点。",
+        "content_type": "",
+        "cover_url": "",
+        "id": 17,
+        "account_id": 1,
+        "publish_date": "2026-09-25",
+        "publishDate": "2026-09-25",
+        "views": 5,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {}
+      }
+    ],
+    "settings": {
+      "timeRange": "week",
+      "customStart": "",
+      "customEnd": "",
+      "includeNotes": false,
+      "includeProblemNotes": false,
+      "includeDetail": false,
+      "includeActions": false,
+      "tone": "direct"
+    }
+  },
+  {
+    "id": "boss",
+    "notes": [
+      {
+        "title": "空材料",
+        "content": "",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 1,
+        "account_id": 1,
+        "publish_date": "2026-09-23",
+        "publishDate": "2026-09-23",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": null,
+        "cover_click_rate": 0,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "旧正文",
+        "content": "这是一段真实的旧版正文，包含完整的自然语言表达。",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 2,
+        "account_id": 1,
+        "publish_date": "2026-09-24",
+        "publishDate": "2026-09-24",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "只有标签",
+        "content": "#五年级 #数学 #学习方法",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 3,
+        "account_id": 1,
+        "publish_date": "2026-09-25",
+        "publishDate": "2026-09-25",
+        "views": 800,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.99,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "页面正文",
+        "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 4,
+        "account_id": 1,
+        "publish_date": "2026-09-26",
+        "publishDate": "2026-09-26",
+        "views": 600,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 1.2,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "正文标签",
+        "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。\n\n【话题标签】\n#五年级 #数学",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 5,
+        "account_id": 1,
+        "publish_date": "2026-09-27",
+        "publishDate": "2026-09-27",
+        "views": 500,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": null,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "正文可靠封面",
+        "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。",
+        "content_type": "图文",
+        "cover_url": "https://img.example/cover.jpg",
+        "id": 6,
+        "account_id": 1,
+        "publish_date": "2026-09-28",
+        "publishDate": "2026-09-28",
+        "views": 10,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0,
+        "material_source_evidence": {
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "封面文字",
+        "content": "【封面 OCR】\n五年级数学提分清单",
+        "content_type": "图文",
+        "cover_url": "https://img.example/cover.jpg",
+        "id": 7,
+        "account_id": 1,
+        "publish_date": "2026-09-29",
+        "publishDate": "2026-09-29",
+        "views": 5,
+        "likes": 2,
+        "saves": 0,
+        "comments": null,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "图片正文",
+        "content": "【正文图片 OCR】\n第一步检查计算习惯。第二步整理错题。第三步复盘原因。",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 8,
+        "account_id": 1,
+        "publish_date": "2026-09-23",
+        "publishDate": "2026-09-23",
+        "views": 1,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.99,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg"
+          ]
+        }
+      },
+      {
+        "title": "OCR 未执行",
+        "content": "【页面描述】\n[未识别正文]\n\n【封面 OCR】\n[未执行]\n\n【正文图片 OCR】\n图片1：[未执行]\n图片2：[未执行]",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 9,
+        "account_id": 1,
+        "publish_date": "2026-09-24",
+        "publishDate": "2026-09-24",
+        "views": 0,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 1.2,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg"
+          ]
+        }
+      },
+      {
+        "title": "长文待 OCR",
+        "content": "【页面描述】\n\n【话题标签】\n#数学\n\n【正文图片 OCR】\n[未执行]",
+        "content_type": "长文",
+        "cover_url": "https://img.example/candidate.jpg",
+        "id": 10,
+        "account_id": 1,
+        "publish_date": "2026-09-25",
+        "publishDate": "2026-09-25",
+        "views": null,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": null,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg"
+          ]
+        }
+      },
+      {
+        "title": "OCR 部分完成",
+        "content": "【正文图片 OCR】\n图片1：第一部分讲计算习惯。\n图片2：[识别失败]\n图片3：[未执行]",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 11,
+        "account_id": 1,
+        "publish_date": "2026-09-26",
+        "publishDate": "2026-09-26",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg",
+            "https://img.example/body-3.jpg"
+          ]
+        }
+      },
+      {
+        "title": "OCR 完整",
+        "content": "【正文图片 OCR】\n图片1：先描述孩子经常出现的计算错误。\n图片2：再给出三个可以执行的检查步骤。",
+        "content_type": "长文",
+        "cover_url": "https://img.example/cover.jpg",
+        "id": 12,
+        "account_id": 1,
+        "publish_date": "2026-09-27",
+        "publishDate": "2026-09-27",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg"
+          ],
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "无封面",
+        "content": "这是一段可以分析的正文。",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 13,
+        "account_id": 1,
+        "publish_date": "2026-09-28",
+        "publishDate": "2026-09-28",
+        "views": 800,
+        "likes": 2,
+        "saves": 0,
+        "comments": null,
+        "cover_click_rate": 0.99,
+        "material_source_evidence": {
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "候选首图",
+        "content": "这是一段可以分析的正文。",
+        "content_type": "图文",
+        "cover_url": "https://img.example/candidate.jpg",
+        "id": 14,
+        "account_id": 1,
+        "publish_date": "2026-09-29",
+        "publishDate": "2026-09-29",
+        "views": 600,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 1.2,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "混合图片",
+        "content": "这是一段可以分析的正文。",
+        "content_type": "图文",
+        "cover_url": "https://img.example/a.jpg|https://img.example/b.jpg|https://img.example/icon.png",
+        "id": 15,
+        "account_id": 1,
+        "publish_date": "2026-09-23",
+        "publishDate": "2026-09-23",
+        "views": 500,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": null,
+        "material_source_evidence": {
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "只有状态",
+        "content": "【采集状态】\n已获得页面信息，OCR待处理",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 16,
+        "account_id": 1,
+        "publish_date": "2026-09-24",
+        "publishDate": "2026-09-24",
+        "views": 10,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "历史格式",
+        "content": "页面正文：孩子做题速度慢，先记录每道题的耗时，再定位卡点。",
+        "content_type": "",
+        "cover_url": "",
+        "id": 17,
+        "account_id": 1,
+        "publish_date": "2026-09-25",
+        "publishDate": "2026-09-25",
+        "views": 5,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {}
+      }
+    ],
+    "settings": {
+      "timeRange": "week",
+      "customStart": "",
+      "customEnd": "",
+      "includeNotes": true,
+      "includeProblemNotes": true,
+      "includeDetail": true,
+      "includeActions": true,
+      "tone": "boss"
+    }
+  },
+  {
+    "id": "checklist",
+    "notes": [
+      {
+        "title": "空材料",
+        "content": "",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 1,
+        "account_id": 1,
+        "publish_date": "2026-09-23",
+        "publishDate": "2026-09-23",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": null,
+        "cover_click_rate": 0,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "旧正文",
+        "content": "这是一段真实的旧版正文，包含完整的自然语言表达。",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 2,
+        "account_id": 1,
+        "publish_date": "2026-09-24",
+        "publishDate": "2026-09-24",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "只有标签",
+        "content": "#五年级 #数学 #学习方法",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 3,
+        "account_id": 1,
+        "publish_date": "2026-09-25",
+        "publishDate": "2026-09-25",
+        "views": 800,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.99,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "页面正文",
+        "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 4,
+        "account_id": 1,
+        "publish_date": "2026-09-26",
+        "publishDate": "2026-09-26",
+        "views": 600,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 1.2,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "正文标签",
+        "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。\n\n【话题标签】\n#五年级 #数学",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 5,
+        "account_id": 1,
+        "publish_date": "2026-09-27",
+        "publishDate": "2026-09-27",
+        "views": 500,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": null,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "正文可靠封面",
+        "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。",
+        "content_type": "图文",
+        "cover_url": "https://img.example/cover.jpg",
+        "id": 6,
+        "account_id": 1,
+        "publish_date": "2026-09-28",
+        "publishDate": "2026-09-28",
+        "views": 10,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0,
+        "material_source_evidence": {
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "封面文字",
+        "content": "【封面 OCR】\n五年级数学提分清单",
+        "content_type": "图文",
+        "cover_url": "https://img.example/cover.jpg",
+        "id": 7,
+        "account_id": 1,
+        "publish_date": "2026-09-29",
+        "publishDate": "2026-09-29",
+        "views": 5,
+        "likes": 2,
+        "saves": 0,
+        "comments": null,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "图片正文",
+        "content": "【正文图片 OCR】\n第一步检查计算习惯。第二步整理错题。第三步复盘原因。",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 8,
+        "account_id": 1,
+        "publish_date": "2026-09-23",
+        "publishDate": "2026-09-23",
+        "views": 1,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.99,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg"
+          ]
+        }
+      },
+      {
+        "title": "OCR 未执行",
+        "content": "【页面描述】\n[未识别正文]\n\n【封面 OCR】\n[未执行]\n\n【正文图片 OCR】\n图片1：[未执行]\n图片2：[未执行]",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 9,
+        "account_id": 1,
+        "publish_date": "2026-09-24",
+        "publishDate": "2026-09-24",
+        "views": 0,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 1.2,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg"
+          ]
+        }
+      },
+      {
+        "title": "长文待 OCR",
+        "content": "【页面描述】\n\n【话题标签】\n#数学\n\n【正文图片 OCR】\n[未执行]",
+        "content_type": "长文",
+        "cover_url": "https://img.example/candidate.jpg",
+        "id": 10,
+        "account_id": 1,
+        "publish_date": "2026-09-25",
+        "publishDate": "2026-09-25",
+        "views": null,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": null,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg"
+          ]
+        }
+      },
+      {
+        "title": "OCR 部分完成",
+        "content": "【正文图片 OCR】\n图片1：第一部分讲计算习惯。\n图片2：[识别失败]\n图片3：[未执行]",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 11,
+        "account_id": 1,
+        "publish_date": "2026-09-26",
+        "publishDate": "2026-09-26",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg",
+            "https://img.example/body-3.jpg"
+          ]
+        }
+      },
+      {
+        "title": "OCR 完整",
+        "content": "【正文图片 OCR】\n图片1：先描述孩子经常出现的计算错误。\n图片2：再给出三个可以执行的检查步骤。",
+        "content_type": "长文",
+        "cover_url": "https://img.example/cover.jpg",
+        "id": 12,
+        "account_id": 1,
+        "publish_date": "2026-09-27",
+        "publishDate": "2026-09-27",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg"
+          ],
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "无封面",
+        "content": "这是一段可以分析的正文。",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 13,
+        "account_id": 1,
+        "publish_date": "2026-09-28",
+        "publishDate": "2026-09-28",
+        "views": 800,
+        "likes": 2,
+        "saves": 0,
+        "comments": null,
+        "cover_click_rate": 0.99,
+        "material_source_evidence": {
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "候选首图",
+        "content": "这是一段可以分析的正文。",
+        "content_type": "图文",
+        "cover_url": "https://img.example/candidate.jpg",
+        "id": 14,
+        "account_id": 1,
+        "publish_date": "2026-09-29",
+        "publishDate": "2026-09-29",
+        "views": 600,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 1.2,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "混合图片",
+        "content": "这是一段可以分析的正文。",
+        "content_type": "图文",
+        "cover_url": "https://img.example/a.jpg|https://img.example/b.jpg|https://img.example/icon.png",
+        "id": 15,
+        "account_id": 1,
+        "publish_date": "2026-09-23",
+        "publishDate": "2026-09-23",
+        "views": 500,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": null,
+        "material_source_evidence": {
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "只有状态",
+        "content": "【采集状态】\n已获得页面信息，OCR待处理",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 16,
+        "account_id": 1,
+        "publish_date": "2026-09-24",
+        "publishDate": "2026-09-24",
+        "views": 10,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "历史格式",
+        "content": "页面正文：孩子做题速度慢，先记录每道题的耗时，再定位卡点。",
+        "content_type": "",
+        "cover_url": "",
+        "id": 17,
+        "account_id": 1,
+        "publish_date": "2026-09-25",
+        "publishDate": "2026-09-25",
+        "views": 5,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {}
+      }
+    ],
+    "settings": {
+      "timeRange": "week",
+      "customStart": "",
+      "customEnd": "",
+      "includeNotes": true,
+      "includeProblemNotes": true,
+      "includeDetail": true,
+      "includeActions": true,
+      "tone": "checklist"
+    }
+  },
+  {
+    "id": "professional",
+    "notes": [
+      {
+        "title": "空材料",
+        "content": "",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 1,
+        "account_id": 1,
+        "publish_date": "2026-09-23",
+        "publishDate": "2026-09-23",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": null,
+        "cover_click_rate": 0,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "旧正文",
+        "content": "这是一段真实的旧版正文，包含完整的自然语言表达。",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 2,
+        "account_id": 1,
+        "publish_date": "2026-09-24",
+        "publishDate": "2026-09-24",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "只有标签",
+        "content": "#五年级 #数学 #学习方法",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 3,
+        "account_id": 1,
+        "publish_date": "2026-09-25",
+        "publishDate": "2026-09-25",
+        "views": 800,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.99,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "页面正文",
+        "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 4,
+        "account_id": 1,
+        "publish_date": "2026-09-26",
+        "publishDate": "2026-09-26",
+        "views": 600,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 1.2,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "正文标签",
+        "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。\n\n【话题标签】\n#五年级 #数学",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 5,
+        "account_id": 1,
+        "publish_date": "2026-09-27",
+        "publishDate": "2026-09-27",
+        "views": 500,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": null,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "正文可靠封面",
+        "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。",
+        "content_type": "图文",
+        "cover_url": "https://img.example/cover.jpg",
+        "id": 6,
+        "account_id": 1,
+        "publish_date": "2026-09-28",
+        "publishDate": "2026-09-28",
+        "views": 10,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0,
+        "material_source_evidence": {
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "封面文字",
+        "content": "【封面 OCR】\n五年级数学提分清单",
+        "content_type": "图文",
+        "cover_url": "https://img.example/cover.jpg",
+        "id": 7,
+        "account_id": 1,
+        "publish_date": "2026-09-29",
+        "publishDate": "2026-09-29",
+        "views": 5,
+        "likes": 2,
+        "saves": 0,
+        "comments": null,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "图片正文",
+        "content": "【正文图片 OCR】\n第一步检查计算习惯。第二步整理错题。第三步复盘原因。",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 8,
+        "account_id": 1,
+        "publish_date": "2026-09-23",
+        "publishDate": "2026-09-23",
+        "views": 1,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.99,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg"
+          ]
+        }
+      },
+      {
+        "title": "OCR 未执行",
+        "content": "【页面描述】\n[未识别正文]\n\n【封面 OCR】\n[未执行]\n\n【正文图片 OCR】\n图片1：[未执行]\n图片2：[未执行]",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 9,
+        "account_id": 1,
+        "publish_date": "2026-09-24",
+        "publishDate": "2026-09-24",
+        "views": 0,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 1.2,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg"
+          ]
+        }
+      },
+      {
+        "title": "长文待 OCR",
+        "content": "【页面描述】\n\n【话题标签】\n#数学\n\n【正文图片 OCR】\n[未执行]",
+        "content_type": "长文",
+        "cover_url": "https://img.example/candidate.jpg",
+        "id": 10,
+        "account_id": 1,
+        "publish_date": "2026-09-25",
+        "publishDate": "2026-09-25",
+        "views": null,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": null,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg"
+          ]
+        }
+      },
+      {
+        "title": "OCR 部分完成",
+        "content": "【正文图片 OCR】\n图片1：第一部分讲计算习惯。\n图片2：[识别失败]\n图片3：[未执行]",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 11,
+        "account_id": 1,
+        "publish_date": "2026-09-26",
+        "publishDate": "2026-09-26",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg",
+            "https://img.example/body-3.jpg"
+          ]
+        }
+      },
+      {
+        "title": "OCR 完整",
+        "content": "【正文图片 OCR】\n图片1：先描述孩子经常出现的计算错误。\n图片2：再给出三个可以执行的检查步骤。",
+        "content_type": "长文",
+        "cover_url": "https://img.example/cover.jpg",
+        "id": 12,
+        "account_id": 1,
+        "publish_date": "2026-09-27",
+        "publishDate": "2026-09-27",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg"
+          ],
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "无封面",
+        "content": "这是一段可以分析的正文。",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 13,
+        "account_id": 1,
+        "publish_date": "2026-09-28",
+        "publishDate": "2026-09-28",
+        "views": 800,
+        "likes": 2,
+        "saves": 0,
+        "comments": null,
+        "cover_click_rate": 0.99,
+        "material_source_evidence": {
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "候选首图",
+        "content": "这是一段可以分析的正文。",
+        "content_type": "图文",
+        "cover_url": "https://img.example/candidate.jpg",
+        "id": 14,
+        "account_id": 1,
+        "publish_date": "2026-09-29",
+        "publishDate": "2026-09-29",
+        "views": 600,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 1.2,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "混合图片",
+        "content": "这是一段可以分析的正文。",
+        "content_type": "图文",
+        "cover_url": "https://img.example/a.jpg|https://img.example/b.jpg|https://img.example/icon.png",
+        "id": 15,
+        "account_id": 1,
+        "publish_date": "2026-09-23",
+        "publishDate": "2026-09-23",
+        "views": 500,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": null,
+        "material_source_evidence": {
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "只有状态",
+        "content": "【采集状态】\n已获得页面信息，OCR待处理",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 16,
+        "account_id": 1,
+        "publish_date": "2026-09-24",
+        "publishDate": "2026-09-24",
+        "views": 10,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "历史格式",
+        "content": "页面正文：孩子做题速度慢，先记录每道题的耗时，再定位卡点。",
+        "content_type": "",
+        "cover_url": "",
+        "id": 17,
+        "account_id": 1,
+        "publish_date": "2026-09-25",
+        "publishDate": "2026-09-25",
+        "views": 5,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {}
+      }
+    ],
+    "settings": {
+      "timeRange": "week",
+      "customStart": "",
+      "customEnd": "",
+      "includeNotes": true,
+      "includeProblemNotes": true,
+      "includeDetail": true,
+      "includeActions": true,
+      "tone": "professional"
+    }
+  },
+  {
+    "id": "encouraging",
+    "notes": [
+      {
+        "title": "空材料",
+        "content": "",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 1,
+        "account_id": 1,
+        "publish_date": "2026-09-23",
+        "publishDate": "2026-09-23",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": null,
+        "cover_click_rate": 0,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "旧正文",
+        "content": "这是一段真实的旧版正文，包含完整的自然语言表达。",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 2,
+        "account_id": 1,
+        "publish_date": "2026-09-24",
+        "publishDate": "2026-09-24",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "只有标签",
+        "content": "#五年级 #数学 #学习方法",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 3,
+        "account_id": 1,
+        "publish_date": "2026-09-25",
+        "publishDate": "2026-09-25",
+        "views": 800,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.99,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "页面正文",
+        "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 4,
+        "account_id": 1,
+        "publish_date": "2026-09-26",
+        "publishDate": "2026-09-26",
+        "views": 600,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 1.2,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "正文标签",
+        "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。\n\n【话题标签】\n#五年级 #数学",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 5,
+        "account_id": 1,
+        "publish_date": "2026-09-27",
+        "publishDate": "2026-09-27",
+        "views": 500,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": null,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "正文可靠封面",
+        "content": "【页面描述】\n孩子计算总出错，可以先检查这三个习惯。",
+        "content_type": "图文",
+        "cover_url": "https://img.example/cover.jpg",
+        "id": 6,
+        "account_id": 1,
+        "publish_date": "2026-09-28",
+        "publishDate": "2026-09-28",
+        "views": 10,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0,
+        "material_source_evidence": {
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "封面文字",
+        "content": "【封面 OCR】\n五年级数学提分清单",
+        "content_type": "图文",
+        "cover_url": "https://img.example/cover.jpg",
+        "id": 7,
+        "account_id": 1,
+        "publish_date": "2026-09-29",
+        "publishDate": "2026-09-29",
+        "views": 5,
+        "likes": 2,
+        "saves": 0,
+        "comments": null,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "图片正文",
+        "content": "【正文图片 OCR】\n第一步检查计算习惯。第二步整理错题。第三步复盘原因。",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 8,
+        "account_id": 1,
+        "publish_date": "2026-09-23",
+        "publishDate": "2026-09-23",
+        "views": 1,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.99,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg"
+          ]
+        }
+      },
+      {
+        "title": "OCR 未执行",
+        "content": "【页面描述】\n[未识别正文]\n\n【封面 OCR】\n[未执行]\n\n【正文图片 OCR】\n图片1：[未执行]\n图片2：[未执行]",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 9,
+        "account_id": 1,
+        "publish_date": "2026-09-24",
+        "publishDate": "2026-09-24",
+        "views": 0,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 1.2,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg"
+          ]
+        }
+      },
+      {
+        "title": "长文待 OCR",
+        "content": "【页面描述】\n\n【话题标签】\n#数学\n\n【正文图片 OCR】\n[未执行]",
+        "content_type": "长文",
+        "cover_url": "https://img.example/candidate.jpg",
+        "id": 10,
+        "account_id": 1,
+        "publish_date": "2026-09-25",
+        "publishDate": "2026-09-25",
+        "views": null,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": null,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg"
+          ]
+        }
+      },
+      {
+        "title": "OCR 部分完成",
+        "content": "【正文图片 OCR】\n图片1：第一部分讲计算习惯。\n图片2：[识别失败]\n图片3：[未执行]",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 11,
+        "account_id": 1,
+        "publish_date": "2026-09-26",
+        "publishDate": "2026-09-26",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg",
+            "https://img.example/body-3.jpg"
+          ]
+        }
+      },
+      {
+        "title": "OCR 完整",
+        "content": "【正文图片 OCR】\n图片1：先描述孩子经常出现的计算错误。\n图片2：再给出三个可以执行的检查步骤。",
+        "content_type": "长文",
+        "cover_url": "https://img.example/cover.jpg",
+        "id": 12,
+        "account_id": 1,
+        "publish_date": "2026-09-27",
+        "publishDate": "2026-09-27",
+        "views": 1000,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {
+          "body_image_urls": [
+            "https://img.example/body-1.jpg",
+            "https://img.example/body-2.jpg"
+          ],
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "无封面",
+        "content": "这是一段可以分析的正文。",
+        "content_type": "图文",
+        "cover_url": "",
+        "id": 13,
+        "account_id": 1,
+        "publish_date": "2026-09-28",
+        "publishDate": "2026-09-28",
+        "views": 800,
+        "likes": 2,
+        "saves": 0,
+        "comments": null,
+        "cover_click_rate": 0.99,
+        "material_source_evidence": {
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "候选首图",
+        "content": "这是一段可以分析的正文。",
+        "content_type": "图文",
+        "cover_url": "https://img.example/candidate.jpg",
+        "id": 14,
+        "account_id": 1,
+        "publish_date": "2026-09-29",
+        "publishDate": "2026-09-29",
+        "views": 600,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 1.2,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "混合图片",
+        "content": "这是一段可以分析的正文。",
+        "content_type": "图文",
+        "cover_url": "https://img.example/a.jpg|https://img.example/b.jpg|https://img.example/icon.png",
+        "id": 15,
+        "account_id": 1,
+        "publish_date": "2026-09-23",
+        "publishDate": "2026-09-23",
+        "views": 500,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": null,
+        "material_source_evidence": {
+          "cover_role": "cover",
+          "cover_source": "official_metadata",
+          "cover_confirmed": true
+        }
+      },
+      {
+        "title": "只有状态",
+        "content": "【采集状态】\n已获得页面信息，OCR待处理",
+        "content_type": "长文",
+        "cover_url": "",
+        "id": 16,
+        "account_id": 1,
+        "publish_date": "2026-09-24",
+        "publishDate": "2026-09-24",
+        "views": 10,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0,
+        "material_source_evidence": {}
+      },
+      {
+        "title": "历史格式",
+        "content": "页面正文：孩子做题速度慢，先记录每道题的耗时，再定位卡点。",
+        "content_type": "",
+        "cover_url": "",
+        "id": 17,
+        "account_id": 1,
+        "publish_date": "2026-09-25",
+        "publishDate": "2026-09-25",
+        "views": 5,
+        "likes": 2,
+        "saves": 0,
+        "comments": 1,
+        "cover_click_rate": 0.136,
+        "material_source_evidence": {}
+      }
+    ],
+    "settings": {
+      "timeRange": "week",
+      "customStart": "",
+      "customEnd": "",
+      "includeNotes": true,
+      "includeProblemNotes": true,
+      "includeDetail": true,
+      "includeActions": true,
+      "tone": "encouraging"
+    }
+  },
+  {
+    "id": "rounding_unicode",
+    "notes": [
+      {
+        "id": 1,
+        "account_id": 1,
+        "title": "  3 个办法？😀  ",
+        "publish_date": "2026-09-29",
+        "views": 400,
+        "likes": 9,
+        "saves": 0,
+        "comments": 0,
+        "cover_click_rate": 0.0225,
+        "content": ""
+      },
+      {
+        "id": 2,
+        "account_id": 1,
+        "title": "",
+        "publish_date": "2026-09-28",
+        "views": 0,
+        "likes": 0,
+        "saves": 0,
+        "comments": 0,
+        "cover_click_rate": 0,
+        "content": ""
+      },
+      {
+        "id": 3,
+        "account_id": 1,
+        "title": "较大互动数",
+        "publish_date": "2026-09-27",
+        "views": 100000,
+        "likes": 1000,
+        "saves": 2000,
+        "comments": 3,
+        "content": "可靠的合成正文。"
+      }
+    ],
+    "settings": {
+      "timeRange": "week",
+      "customStart": "",
+      "customEnd": "",
+      "includeNotes": true,
+      "includeProblemNotes": true,
+      "includeDetail": true,
+      "includeActions": true,
+      "tone": "direct"
+    }
+  }
+]

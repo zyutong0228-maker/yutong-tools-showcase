@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta property="og:title" content="受控 meta 标题">
+  <title>普通图文固定夹具</title>
+</head>
+<body>
+  <header class="search-panel">
+    <img src="https://static.example/search-icon.png" width="24" height="24" alt="搜索">
+  </header>
+  <aside class="world-cup-activity">
+    <img src="https://static.example/football-event.png" width="96" height="96" alt="世界杯活动">
+  </aside>
+  <main id="noteContainer" class="note-detail-container" data-note-detail style="display:block;width:900px;height:720px">
+    <section class="author-card">
+      <img class="avatar" src="https://img.example/avatar.png" width="48" height="48" alt="头像">
+    </section>
+    <article class="note-content">
+      <h1 class="title">普通三图笔记</h1>
+      <div id="detail-desc" class="desc">这是一段真实页面正文。 #学习方法 #五年级</div>
+      <time class="date" datetime="2026-07-15T10:20:00+08:00">2026-07-15 10:20</time>
+    </article>
+    <section class="swiper note-slider" data-note-media="carousel">
+      <div class="swiper-slide"><img src="https://img.example/cover.jpg?x-oss-process=first" width="1080" height="1440" alt="封面"></div>
+      <div class="swiper-slide"><img src="https://img.example/body-2.jpg?xsec_token=temp-a" width="1080" height="1440" alt="正文图片2"></div>
+      <div class="swiper-slide"><img src="https://img.example/body-2.jpg?xsec_token=temp-b" width="1080" height="1440" alt="重复图片"></div>
+      <div class="swiper-slide"><img src="https://img.example/body-3.jpg" width="1080" height="1440" alt="正文图片3"></div>
+    </section>
+    <section class="comments"><p>评论区文字不能进入正文</p></section>
+  </main>
+  <section class="recommend-list">
+    <h1 class="title">推荐笔记标题</h1>
+    <p>推荐区文字不能进入正文</p>
+    <img src="https://img.example/recommended.jpg" width="1080" height="1440" alt="推荐图">
+  </section>
+</body>
+</html>
