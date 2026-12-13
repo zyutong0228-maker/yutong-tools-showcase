@@ -68,7 +68,9 @@ jobs:
 
   topic-radar:
     name: Topic Radar (Python Unittest + JS UI Checks)
-    runs-on: ubuntu-latest
+    runs-on: macos-latest
+    env:
+      TZ: Asia/Shanghai
     defaults:
       run:
         working-directory: topic-radar

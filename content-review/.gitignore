@@ -2,6 +2,7 @@
 .env
 .env.local
 .env.*
+!.env.example
 backend/accounts_config.json
 
 # 后端日志
@@ -20,18 +21,8 @@ data/backups/
 backend/data/
 backend/notes.db
 
-# 构建、缓存和临时输出
-# output/ 下仅跟踪指定的评审/重设计交付物，其余仍忽略
-output/*
-!output/
-!output/2026-09-08-architecture-review-and-refactor-plan.md
-!output/matrix-actions-redesign-preview.html
-!output/matrix-actions-redesign-variant-a.png
-!output/matrix-actions-redesign-variant-b.png
-!output/matrix-actions-redesign-variant-c.png
-!output/matrix-actions-redesign-full.png
-!output/matrix-actions-real-after.png
-!output/matrix-actions-real-after-mobile.png
+# 历史本地产物忽略规则
+output/
 05_发送给ChatGPT/
 .playwright-cli/
 .pytest_cache/
@@ -66,6 +57,7 @@ gpt-review-package_*/
 **/screenshot*.js
 **/screenshot*.cjs
 **/verify_*.py
+!backend/verify_analysis_quality_gate.py
 **/test_*.py
 # Backend tests live in backend/tests/ and must be tracked without git add -f.
 !backend/tests/test_*.py
