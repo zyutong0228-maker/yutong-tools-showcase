@@ -1,0 +1,25 @@
+# 系统文件
+.DS_Store
+# 视频（体积太大，留在本机）
+*.mp4
+*.mov
+*.MP4
+*.MOV
+# 下载器、语音识别模型、第三方程序、Python 虚拟环境（可重新下载或安装）
+wx_video_download
+wx_video_download.exe
+微信视频号工具/工具依赖/asr-venv/
+微信视频号工具/工具依赖/asr-models/
+微信视频号工具/工具依赖/bin/
+微信视频号工具/01-按博主下载与本地转写/whisper.cpp/
+微信视频号工具/工作台分发缓存/
+asr-models/
+.venv/
+# 本机运行目录、证书、数据库
+.wx-channels/
+*.db
+*.pem
+*.key
+# Python 缓存
+__pycache__/
+*.pyc

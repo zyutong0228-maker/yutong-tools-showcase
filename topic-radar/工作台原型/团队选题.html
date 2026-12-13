@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>团队选题 · 视频号选题工作台</title>
+<link rel="stylesheet" href="/team/team.css">
+<style>
+  :root {
+    --bg:#FFFFFF;--surface:#FFFFFF;--surface-soft:#F7F8F8;--surface-muted:#F1F2F2;
+    --border:#E4E6E7;--border-strong:#CED2D5;--text:#181818;--text-2:#6A6A6A;--text-muted:#6A6A6A;
+    --cool:#3F7FA6;--cool-hover:#326A8C;--cool-soft:#EAF3F8;--cool-border:#CCDFEA;
+    --ok:#4F7D67;--ok-soft:#F0F6F2;--ok-border:#D5E5DA;--warn:#A17B42;--warn-soft:#FBF7EF;--warn-border:#E9DDC6;
+    --err:#B45B5B;--err-soft:#FBF2F2;--err-border:#EACFCF;--radius-sm:8px;--radius-md:12px;--radius-lg:20px;
+    --shadow-md:0 8px 24px rgba(24,24,24,.08);--shadow-lg:0 16px 48px rgba(24,24,24,.14);
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; overflow: hidden; }
+  body { margin: 0; display: flex; flex-direction: column; height: 100vh; overflow: hidden; background: var(--bg); color: var(--text); font: 14px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif; }
+  button, input, textarea, select { font: inherit; }
+  button { cursor: pointer; }
+  button:disabled { cursor: default; opacity: .55; }
+  [hidden] { display: none !important; }
+  .topbar { flex: none; height: 72px; background: var(--surface); border-bottom: 1px solid var(--border); }
+  .topbar-inner { max-width: 1440px; height: 100%; margin: auto; padding: 0 32px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+  .brand-name { font-size: 18px; font-weight: 650; white-space: nowrap; }
+  .brand-divider, .brand-team { color: var(--text-muted); font-weight: 400; }
+  .nav-tabs { display: flex; align-items: center; gap: 4px; }
+  .nav-tab { min-height: 36px; padding: 8px 12px; border: 0; border-radius: var(--radius-sm); background: var(--cool-soft); color: var(--cool); font-weight: 650; }
+  .nav-count { display: inline-flex; align-items: center; justify-content: center; height: 20px; min-width: 20px; padding: 0 6px; border-radius: var(--radius-sm); background: var(--surface-muted); text-align: center; font-size: 12px; line-height: 1; font-variant-numeric: tabular-nums; }
+  .top-actions { display: flex; align-items: center; gap: 8px; }
+  .container { flex: 1; min-height: 0; width: 100%; max-width: 1440px; margin: 0 auto; padding: 12px 32px 16px; display: flex; flex-direction: column; overflow: hidden; }
+  .btn { min-height: 36px; padding: 6px 12px; border: 1px solid var(--border-strong); border-radius: var(--radius-sm); background: var(--surface); color: var(--text); font-weight: 500; display: inline-flex; align-items: center; justify-content: center; gap: 4px; text-decoration: none; }
+  .btn:hover { background: var(--surface-soft); }
+  .btn-primary { border-color: var(--cool); background: var(--cool); color: var(--surface); }
+  .btn-primary:hover { background: var(--cool-hover); }
+  .btn-soft { border-color: transparent; background: var(--cool-soft); color: var(--cool); }
+  .btn-danger-soft { border-color: transparent; color: var(--err); }
+  .btn-sm { min-height: 36px; font-size: 13px; }
+  .btn-xs { min-height: 32px; padding: 4px 8px; font-size: 13px; }
+  .dl-title-tabs { display: flex; align-items: center; flex-wrap: nowrap; gap: 20px; height: 48px; min-width: 0; }
+  .dl-section-title { margin: 0; font-size: 18px; line-height: 1; }
+  .dl-title-tab { display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0; border: 0; background: transparent; color: var(--text-muted); font-weight: 500; white-space: nowrap; }
+  .dl-title-tab.is-current { color: var(--text); font-weight: 650; }
+  .seg { display: flex; align-items: center; flex-wrap: wrap; gap: 4px; }
+  .seg-btn { min-height: 36px; padding: 8px 12px; border: 0; border-radius: var(--radius-sm); background: transparent; color: var(--text); }
+  .seg-btn.active { background: var(--cool); color: var(--surface); }
+  .kw-status-box { padding: 12px 16px; border-radius: var(--radius-md); background: var(--surface-soft); color: var(--text-2); }
+  .kw-status-box.is-error { background: var(--err-soft); color: var(--err); }
+  .team-page-head { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 48px; min-height: 48px; max-height: 48px; margin-bottom: 4px; padding: 0 16px 0 0; flex-wrap: nowrap; }
+  .leader-filter-dropdowns { display: flex; align-items: center; gap: 8px; flex: none; flex-wrap: nowrap; height: 48px; }
+  .leader-dropdown { position: relative; width: 176px; min-width: 160px; flex: none; }
+  .leader-dropdown-btn { width: 100%; height: 36px; min-height: 36px; max-height: 36px; padding: 0 10px 0 12px; display: inline-flex; align-items: center; justify-content: space-between; gap: 6px; font-size: 13px; line-height: 1; }
+  .leader-dropdown-btn.is-selected { border-color: var(--cool-border); background: var(--cool-soft); color: var(--cool); }
+  .leader-dropdown-text { flex: 1; min-width: 0; text-align: left; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .leader-dropdown-arrow { flex: none; font-size: 12px; line-height: 1; color: var(--text-muted); }
+  .leader-dropdown-btn.is-selected .leader-dropdown-arrow { color: var(--cool); }
+  .leader-dropdown-menu { position: absolute; top: calc(100% + 4px); right: 0; min-width: 100%; width: max-content; max-width: 280px; max-height: 320px; overflow-y: auto; z-index: 40; padding: 4px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); box-shadow: var(--shadow-md); }
+  .leader-dropdown-option { width: 100%; min-height: 36px; padding: 6px 10px; border: 0; border-radius: 6px; background: transparent; color: var(--text); font-size: 13px; display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; }
+  .leader-dropdown-option:hover { background: var(--surface-soft); }
+  .leader-dropdown-option.active { background: var(--cool-soft); color: var(--cool); font-weight: 600; }
+  .leader-dropdown-option-name { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .leader-dropdown-option-count { flex: none; color: var(--text-muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+  .leader-dropdown-option.active .leader-dropdown-option-count { color: var(--cool); }
+  .team-new-box { flex: none; padding: 8px 12px; margin-bottom: 12px; cursor: pointer; white-space: nowrap; }
+  #team-error { flex: none; margin-bottom: 12px; }
+  .leader-workspace { flex: 1; min-height: 0; display: grid; grid-template-columns: 340px minmax(0,1fr); gap: 24px; align-items: stretch; overflow: hidden; }
+  .leader-list { min-width: 0; min-height: 0; height: 100%; overflow-y: auto; overflow-x: hidden; padding-right: 24px; border-right: 1px solid var(--border); scrollbar-width: none; -ms-overflow-style: none; }
+  .leader-list::-webkit-scrollbar { display: none; width: 0; height: 0; }
+  .leader-list-item { display: grid; grid-template-columns: 56px minmax(0,1fr); gap: 12px; padding: 16px 12px; border-bottom: 1px solid var(--border); cursor: pointer; }
+  .leader-list-item:hover { background: var(--surface-soft); }
+  .leader-list-item.active { border-radius: var(--radius-sm); background: var(--cool-soft); }
+  .leader-list-item.is-new { animation: leader-new-fade 8s ease-out forwards; }
+  .team-new-tag { display: inline-block; margin-left: 8px; padding: 0 4px; border-radius: 4px; background: var(--cool-soft); color: var(--cool); font-size: 12px; font-weight: 500; }
+  @keyframes leader-new-fade { from { background: var(--cool-soft); } to { background: var(--surface); } }
+  .leader-list-cover { width: 56px; height: 76px; border-radius: var(--radius-sm); background: var(--surface-muted); object-fit: cover; }
+  .leader-list-title { margin: 0 0 8px; font-size: 14px; font-weight: 600; line-height: 1.5; }
+  .team-account-chip { display: inline-flex; align-items: center; padding: 0 8px; border-radius: var(--radius-sm); background: var(--cool); color: var(--surface); font-size: 12px; font-weight: 600; line-height: 20px; }
+  .leader-list-meta { margin-top: 4px; color: var(--text-muted); font-size: 12px; line-height: 1.7; }
+  .leader-list-meta strong { color: var(--text); font-weight: 650; }
+  .leader-list-metrics { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 4px; margin-top: 8px; color: var(--text-2); font-size: 12px; font-variant-numeric: tabular-nums; }
+  .leader-list-metric { display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .leader-list-metric strong { color: var(--text); font-size: 13px; font-weight: 600; }
+  .leader-detail { min-width: 0; min-height: 0; height: 100%; display: flex; flex-direction: column; overflow: hidden; }
+  .leader-detail-head { flex: none; display: none; align-items: center; justify-content: space-between; gap: 16px; padding-right: 16px; }
+  .leader-detail-body { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(220px,300px) minmax(0,1fr); gap: 24px; margin-top: 0; align-items: stretch; overflow: hidden; }
+  .leader-media { min-width: 0; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
+  .leader-media-title { flex: none; height: 27px; margin: 0 0 20px; color: var(--text); font-size: 18px; font-weight: 650; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+  .leader-media-content { flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: stretch; overflow: hidden; }
+  .leader-video { width: 100%; flex: 0 1 480px; min-height: 320px; height: 480px; max-height: 480px; border-radius: var(--radius-md); background: var(--text); object-fit: contain; }
+  .leader-media .leader-video.empty-state { display: flex; align-items: center; justify-content: center; }
+  .leader-detail.is-rejecting .leader-video { min-height: 200px; }
+  .leader-media-meta { flex: none; margin-top: 8px; color: var(--text); font-size: 14px; font-weight: 650; }
+  .leader-info { min-width: 0; min-height: 0; display: flex; flex-direction: column; overflow: hidden; padding-right: 16px; }
+  .leader-info-fixed { flex: none; }
+  .leader-account-title { height: 27px; margin: 0 0 20px; display: flex; align-items: flex-start; justify-content: flex-start; color: var(--text); font-size: 18px; font-weight: 650; line-height: 1.5; white-space: nowrap; }
+  .leader-account-title .team-account-chip { flex: none; margin-right: 8px; padding: 0 8px; font-size: 14px; line-height: 24px; }
+  .leader-info .team-metrics { margin: 0 0 12px; padding: 8px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+  .leader-info .team-metric dd { font-size: 20px; font-weight: 700; }
+  .leader-script-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 8px; }
+  .leader-script-head h4 { margin: 0; font-size: 16px; }
+  .leader-script-scroll { flex: 1; min-height: 0; overflow-y: auto; padding: 12px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface-soft); }
+  .leader-detail-foot { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 12px; padding: 12px 16px 0 0; border-top: 1px solid var(--border); }
+  .leader-detail-note { color: var(--text-muted); font-size: 12px; }
+  .leader-detail-actions { display: flex; justify-content: flex-end; gap: 8px; }
+  .leader-detail-actions.is-rejecting { width: 100%; justify-content: space-between; }
+  .leader-detail-actions .btn-danger-soft { border-color: var(--err-border); color: var(--err); }
+  .team-reject-panel { flex: none; margin: 12px 16px 0 0; padding: 12px; border-radius: var(--radius-md); background: var(--surface-soft); }
+  .team-reject-panel .btn { margin-top: 8px; }
+  .empty-state { padding: 48px 24px; text-align: center; color: var(--text-muted); }
+  .modal-backdrop { position: fixed; inset: 0; z-index: 50; display: none; align-items: center; justify-content: center; padding: 24px; background: rgba(24,24,24,.48); }
+  .modal-backdrop.open { display: flex; }
+  .modal { width: min(580px,100%); max-height: 90vh; display: flex; flex-direction: column; overflow: hidden; border-radius: var(--radius-lg); background: var(--surface); box-shadow: var(--shadow-lg); }
+  .modal-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 28px; border-bottom: 1px solid var(--border); }
+  .modal-head h3 { margin: 0; font-size: 18px; font-weight: 650; }
+  .modal-close { flex: none; width: 32px; height: 32px; border: 0; border-radius: 50%; background: var(--surface-muted); color: var(--text); font-size: 20px; }
+  .modal-body { min-height: 0; overflow-y: auto; padding: 24px 28px; }
+  .modal-foot { display: flex; justify-content: flex-end; gap: 8px; padding: 16px 28px; border-top: 1px solid var(--border); }
+  .modal label { display: block; margin-bottom: 8px; color: var(--text-2); font-size: 13px; }
+  .modal .team-title-input { margin-bottom: 20px; }
+  .modal .token-box { height: auto; min-height: 48px; flex-wrap: wrap; }
+  .modal input[type="password"] { width: 100%; }
+  .team-role-actions { display: flex; gap: 12px; margin-top: 20px; }
+  .team-role-actions .btn { flex: 1; }
+  .team-modal-hint { color: var(--text-muted); }
+  .team-name-list { display: flex; flex-wrap: wrap; gap: 8px; }
+  #team-mobile-nav { display: none; }
+  .toast { position: fixed; right: 24px; bottom: 24px; z-index: 100; max-width: calc(100vw - 48px); padding: 12px 16px; border-radius: var(--radius-md); background: var(--text); color: var(--surface); box-shadow: var(--shadow-md); opacity: 0; pointer-events: none; }
+  .toast.show { opacity: 1; }
+
+  @media (max-width: 1020px) {
+    .leader-workspace { grid-template-columns: 300px minmax(0,1fr); }
+    .leader-list { padding-right: 16px; }
+    .leader-detail-body { grid-template-columns: 220px minmax(0,1fr); gap: 16px; }
+  }
+  @media (min-width: 640px) and (max-width: 960px) {
+    .leader-dropdown { width: 140px; min-width: 120px; }
+  }
+  @media (min-width: 640px) and (max-width: 780px) {
+    .dl-title-tab .nav-count { display: none; }
+    .dl-title-tabs { gap: 12px; }
+  }
+  @media (max-width: 639px) {
+    html, body { height: auto; overflow: visible; display: block; }
+    .topbar { height: 64px; }
+    .topbar-inner { padding: 0 16px; gap: 8px; }
+    .brand-name { font-size: 16px; }
+    .brand-divider { display: none; }
+    .nav-tabs { display: none; }
+    #team-mobile-nav { display: block; min-height: 44px; max-width: 104px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--surface); color: var(--text); }
+    .top-actions .btn { min-height: 44px; padding: 4px 8px; }
+    .container { display: block; overflow: visible; padding: 16px 16px 32px; }
+    .team-page-head { height: auto; min-height: 0; max-height: none; padding: 0; align-items: stretch; flex-direction: column; gap: 8px; margin-bottom: 12px; }
+    .team-page-head .dl-title-tabs { width: 100%; height: auto; justify-content: space-between; gap: 8px; }
+    .team-page-head .dl-section-title { font-size: 16px; }
+    .leader-filter-dropdowns { width: 100%; height: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .leader-dropdown { width: 100%; min-width: 0; }
+    .leader-dropdown-btn { height: 44px; min-height: 44px; max-height: 44px; }
+    .leader-dropdown-menu { left: 0; right: 0; width: 100%; max-width: none; }
+    .team-new-box { align-self: flex-end; }
+    .leader-workspace { display: block; overflow: visible; }
+    .leader-list { height: auto; overflow: visible; padding: 0; border: 0; }
+    .leader-list-item { grid-template-columns: 72px minmax(0,1fr); padding: 16px 0; }
+    .leader-list-cover { width: 72px; height: 96px; }
+    .leader-list-title { font-size: 16px; }
+    .leader-list-meta { font-size: 13px; }
+    .leader-detail { display: none; height: auto; overflow: visible; }
+    body.team-detail-open .leader-list, body.team-detail-open .team-page-head, body.team-detail-open .team-new-box { display: none; }
+    body.team-detail-open .leader-detail { display: block; padding-bottom: 96px; }
+    body.team-detail-open .container { padding-top: 0; }
+    .leader-detail-head { position: sticky; top: 0; z-index: 20; display: flex; padding: 8px 0; background: var(--surface); }
+    #team-detail-back { display: inline-flex; min-height: 44px; padding-left: 0; border: 0; background: transparent; color: var(--cool); }
+    .leader-detail-body { display: block; margin-top: 8px; overflow: visible; }
+    .leader-media-title { height: auto; max-height: 54px; margin-bottom: 8px; -webkit-line-clamp: 2; }
+    .leader-media-content { display: block; overflow: visible; }
+    .leader-video { height: auto; min-height: 0; max-height: 46vh; }
+    .leader-account-title { height: auto; min-height: 0; margin: 16px 0 8px; }
+    .leader-info { display: block; overflow: visible; padding: 0; }
+    .leader-script-scroll { overflow: visible; }
+    .leader-detail-foot { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; margin: 0; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: var(--surface); }
+    .leader-detail-note { display: none; }
+    .leader-detail-actions { width: 100%; }
+    .leader-detail-actions .btn { flex: 1; min-height: 44px; }
+    .team-reject-panel { position: fixed; left: 0; right: 0; bottom: 80px; z-index: 31; margin: 0; padding: 12px 16px; border-top: 1px solid var(--border); }
+    .team-reject-panel .btn { min-height: 44px; }
+    .modal-backdrop { padding: 0; }
+    .modal { width: calc(100% - 32px); max-height: 90dvh; }
+    .modal-close { width: 44px; height: 44px; }
+    .modal .btn, .team-role-actions .btn { min-height: 44px; }
+    .toast { right: 16px; bottom: 16px; }
+  }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand-name">视频号选题工作台 <span class="brand-divider">|</span> <span class="brand-team">团队选题</span></div>
+    <nav class="nav-tabs" aria-label="主导航"><button class="nav-tab" type="button">团队选题 <span class="nav-count" id="team-nav-pending">0</span></button></nav>
+    <select id="team-mobile-nav" aria-label="切换审批列表"><option value="pending">待审批</option><option value="confirmed">已通过</option><option value="rejected">已驳回</option></select>
+    <div class="top-actions"><button class="btn btn-sm team-mobile-button" id="team-mobile-open-btn" type="button">▦ 用手机打开</button><button class="btn btn-sm" id="team-switch-btn" type="button">切换身份</button></div>
+  </div>
+</header>
+<main class="container">
+  <div class="team-page-head">
+    <div class="dl-title-tabs" id="team-status-tabs">
+      <button class="dl-section-title dl-title-tab is-current" data-team-status="pending" type="button">待审批 <span class="nav-count" id="team-pending-count">0</span></button>
+      <button class="dl-section-title dl-title-tab" data-team-status="confirmed" type="button">已通过 <span class="nav-count" id="team-confirmed-count">0</span></button>
+      <button class="dl-section-title dl-title-tab" data-team-status="rejected" type="button">已驳回 <span class="nav-count" id="team-rejected-count">0</span></button>
+    </div>
+    <div class="leader-filter-dropdowns" id="team-filter-dropdowns">
+      <div class="leader-dropdown" data-dropdown="person">
+        <button class="btn btn-sm leader-dropdown-btn" id="team-person-btn" type="button" aria-haspopup="listbox" aria-expanded="false"><span class="leader-dropdown-text">同事：全部</span><span class="leader-dropdown-arrow" aria-hidden="true">▾</span></button>
+        <div class="leader-dropdown-menu" id="team-person-menu" role="listbox" hidden></div>
+      </div>
+      <div class="leader-dropdown" data-dropdown="account">
+        <button class="btn btn-sm leader-dropdown-btn" id="team-account-btn" type="button" aria-haspopup="listbox" aria-expanded="false"><span class="leader-dropdown-text">账号：全部</span><span class="leader-dropdown-arrow" aria-hidden="true">▾</span></button>
+        <div class="leader-dropdown-menu" id="team-account-menu" role="listbox" hidden></div>
+      </div>
+    </div>
+  </div>
+  <div class="kw-status-box team-new-box" id="team-new-box" role="button" tabindex="0" hidden></div>
+  <div class="kw-status-box is-error" id="team-error" role="alert" hidden></div>
+  <div class="leader-workspace">
+    <aside class="leader-list" id="team-record-list" aria-label="选题列表"></aside>
+    <section class="leader-detail" id="team-detail" aria-label="选题详情">
+      <div class="leader-detail-head"><button class="btn" id="team-detail-back" type="button">‹ <span id="team-detail-back-label">待审批</span></button></div>
+      <div class="leader-detail-body"><div class="leader-media"><h2 class="leader-media-title" id="team-detail-title"></h2><div class="leader-media-content" id="team-detail-media"></div></div><div class="leader-info" id="team-detail-info"></div></div>
+      <div class="team-reject-panel" id="team-reject-panel" hidden><label for="team-reject-reason">驳回原因（可空）</label><textarea class="team-reason-input" id="team-reject-reason"></textarea></div>
+      <div class="leader-detail-foot" id="team-detail-foot"></div>
+    </section>
+  </div>
+</main>
+
+<div class="modal-backdrop" id="team-login-modal" role="dialog" aria-modal="true" aria-labelledby="team-login-title">
+  <div class="modal">
+    <div class="modal-head"><h3 id="team-login-title">选择团队身份</h3></div>
+    <div class="modal-body">
+      <div id="team-login-role"><p class="team-modal-hint">第一次使用，先选你是谁。</p><div class="team-role-actions"><button class="btn btn-primary" id="team-login-leader" type="button">我是领导</button><button class="btn" id="team-login-colleague" type="button">我是同事</button></div></div>
+      <form id="team-public-profile" hidden><label for="team-public-profile-name">你的名字</label><input class="team-title-input" id="team-public-profile-name" maxlength="20" required><label for="team-public-account-input">负责的账号</label><div class="token-box" id="team-public-account-box"><input class="token-input" id="team-public-account-input" placeholder="输入账号名后按回车"></div><p class="team-modal-hint">至少填一个账号。</p><button class="btn btn-primary" type="submit">保存</button></form>
+      <form id="team-login-password" hidden><p class="team-modal-hint" id="team-password-hint"></p><label for="team-password">领导口令</label><input class="team-title-input" id="team-password" type="password" autocomplete="current-password" required><div id="team-password-confirm-wrap" hidden><label for="team-password-confirm">再输一遍</label><input class="team-title-input" id="team-password-confirm" type="password" autocomplete="new-password"></div><button class="btn btn-primary" id="team-password-submit" type="submit">进入团队选题</button></form>
+      <div class="kw-status-box is-error" id="team-login-error" role="alert" hidden></div>
+    </div>
+    <div class="modal-foot"><button class="btn" id="team-login-back" type="button">返回</button></div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="team-mobile-modal" role="dialog" aria-modal="true" aria-labelledby="team-mobile-title">
+  <div class="modal"><div class="modal-head"><h3 id="team-mobile-title">用手机打开</h3><button class="modal-close" data-team-close="mobile" type="button" aria-label="关闭">×</button></div><div class="modal-body"><div class="team-qr-wrap"><div class="team-qr" id="team-qr"></div><div class="team-qr-address" id="team-qr-address"></div><p class="team-modal-hint">手机连公司 Wi-Fi，扫码后会要求输入领导口令。</p></div></div></div>
+</div>
+<div class="toast" id="team-toast"></div>
+<script src="/team/qrcodegen.js"></script>
+<script src="/team/leader.js"></script>
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>视频号选题工作台 · 首次使用 4 步放行与操作图示</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 18px 64px;
+      background: #F6F8FC;
+      color: #0F172A;
+      font: 15px/1.6 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    main { max-width: 960px; margin: 0 auto; }
+    h1 { margin: 0 0 8px; font-size: 26px; }
+    .lead { margin: 0 0 24px; color: #475569; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid #E2E8F0;
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: #DBEAFE;
+      color: #1D4ED8;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .card h2 { margin: 0 0 8px; font-size: 17px; }
+    .card p { margin: 10px 0 0; color: #475569; font-size: 13.5px; }
+    .kbd {
+      display: inline-block;
+      padding: 1px 6px;
+      border: 1px solid #CBD5E1;
+      border-bottom-width: 2px;
+      border-radius: 5px;
+      background: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      color: #0F172A;
+    }
+    svg { display: block; width: 100%; height: auto; }
+    .quick-use { margin-top: 24px; }
+    .quick-use h2 { margin: 0; font-size: 18px; }
+    .quick-use ul { margin: 8px 0 0; padding-left: 20px; }
+    .quick-use li { margin-top: 4px; }
+    .note-box p { margin: 0; }
+    .note-box p + p { margin-top: 8px; }
+    .note-box {
+      margin-top: 22px;
+      background: #FFFBEB;
+      border: 1px solid #FDE68A;
+      border-radius: 12px;
+      padding: 14px 18px;
+      color: #92400E;
+      font-size: 13.5px;
+    }
+    @media (max-width: 760px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>首次使用：只能由你自己点的 4 步图示</h1>
+    <p class="lead">在公司下载页选这台电脑对应的启动包，解压后双击「启动工作台助手」。浏览器会打开 <code>http://127.0.0.1:8766</code>。按电脑弹窗同意配对，再把口令输进网页。工具有缺项时，点「同意并安装」。</p>
+
+    <div class="grid">
+      <section class="card">
+        <span class="badge">第 1 步（Mac 首次双击时）</span>
+        <h2>遇到「身份不明的开发者」怎么放行</h2>
+        <svg viewBox="0 0 380 175" aria-label="Mac 放行启动脚本示意图">
+          <rect x="4" y="6" width="176" height="162" rx="12" fill="#F8FAFC" stroke="#CBD5E1"/>
+          <circle cx="92" cy="36" r="14" fill="#FEF3C7" stroke="#F59E0B"/>
+          <text x="92" y="41" text-anchor="middle" font-size="14" font-weight="700" fill="#B45309">!</text>
+          <text x="92" y="66" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">无法打开启动工作台助手</text>
+          <text x="92" y="84" text-anchor="middle" font-size="10" fill="#64748B">点右侧「完成」关闭提示</text>
+          <rect x="22" y="106" width="62" height="24" rx="6" fill="#E2E8F0"/>
+          <text x="53" y="122" text-anchor="middle" font-size="10" fill="#475569">移到废纸篓</text>
+          <rect x="96" y="106" width="66" height="24" rx="6" fill="#2563EB"/>
+          <text x="129" y="122" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">点「完成」</text>
+          <text x="92" y="150" text-anchor="middle" font-size="10" fill="#475569">① 不要移到废纸篓</text>
+
+          <rect x="196" y="6" width="180" height="162" rx="12" fill="#FFFBEB" stroke="#FDE68A"/>
+          <text x="286" y="30" text-anchor="middle" font-size="11" font-weight="700" fill="#92400E">系统设置 → 隐私与安全性</text>
+          <rect x="212" y="44" width="148" height="46" rx="8" fill="#fff" stroke="#FCD34D"/>
+          <text x="222" y="63" font-size="10" fill="#0F172A">已阻止使用启动工作台助手</text>
+          <text x="222" y="79" font-size="9.5" fill="#64748B">向下滑到「安全性」底部</text>
+          <rect x="280" y="104" width="80" height="26" rx="6" fill="#DC2626"/>
+          <text x="320" y="121" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">仍要打开</text>
+          <text x="286" y="150" text-anchor="middle" font-size="10" fill="#92400E">② 输密码后回去再双击</text>
+        </svg>
+        <p>也可以在访达对 <code>启动工作台助手.command</code> 点 <strong>右键 → 打开 → 仍要打开</strong>。Windows 双击 <code>启动工作台助手.bat</code>。</p>
+      </section>
+
+      <section class="card">
+        <span class="badge">第 2 步（装本机通行证时）</span>
+        <h2>输开机密码，找不到窗口按 <span class="kbd">⌘Tab</span></h2>
+        <svg viewBox="0 0 380 175" aria-label="系统密码框与 Command+Tab 切换示意图">
+          <rect x="14" y="10" width="228" height="154" rx="12" fill="#fff" stroke="#CBD5E1"/>
+          <rect x="14" y="10" width="228" height="30" rx="12" fill="#F1F5F9"/>
+          <text x="30" y="30" font-size="11" font-weight="700" fill="#0F172A">钥匙串访问：正在修改信任设置</text>
+          <text x="30" y="62" font-size="10.5" fill="#475569">请输入电脑开机密码安装本机通行证</text>
+          <rect x="30" y="74" width="196" height="26" rx="6" fill="#F8FAFC" stroke="#94A3B8"/>
+          <text x="40" y="91" font-size="12" fill="#334155">••••••••（输入开机密码）</text>
+          <rect x="140" y="114" width="86" height="28" rx="7" fill="#2563EB"/>
+          <text x="183" y="132" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">更新设置</text>
+
+          <rect x="256" y="28" width="110" height="118" rx="12" fill="#EFF6FF" stroke="#BFDBFE"/>
+          <text x="311" y="54" text-anchor="middle" font-size="11" font-weight="700" fill="#1D4ED8">弹窗藏在后面？</text>
+          <rect x="276" y="68" width="70" height="26" rx="6" fill="#fff" stroke="#93C5FD"/>
+          <text x="311" y="85" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E40AF">⌘ + Tab</text>
+          <text x="311" y="114" text-anchor="middle" font-size="10" fill="#1E3A8A">按住 ⌘ 敲 Tab</text>
+          <text x="311" y="130" text-anchor="middle" font-size="10" fill="#1E3A8A">切到钥匙图标窗口</text>
+        </svg>
+        <p>每台电脑单独安装本机通行证。Windows 如果弹出这一步的系统确认框，请本人点「是」。</p>
+      </section>
+
+      <section class="card">
+        <span class="badge">第 3 步（每次搜索前）</span>
+        <h2>在弹窗确认临时调整上网设置</h2>
+        <svg viewBox="0 0 380 175" aria-label="每次搜索前确认临时调整上网设置示意图">
+          <rect x="10" y="34" width="106" height="106" rx="12" fill="#EFF6FF" stroke="#BFDBFE"/>
+          <text x="63" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="#1D4ED8">① 你点同意</text>
+          <text x="63" y="88" text-anchor="middle" font-size="10" fill="#334155">只管本次操作</text>
+          <text x="63" y="106" text-anchor="middle" font-size="10" fill="#334155">先备份原网络</text>
+
+          <polygon points="122,82 134,87 122,92" fill="#64748B"/>
+          <rect x="140" y="34" width="106" height="106" rx="12" fill="#F8FAFC" stroke="#CBD5E1"/>
+          <text x="193" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">② 自动搜索</text>
+          <text x="193" y="88" text-anchor="middle" font-size="10" fill="#475569">经过本机下载器</text>
+          <text x="193" y="106" text-anchor="middle" font-size="10" fill="#475569">按词轮转翻页</text>
+
+          <polygon points="252,82 264,87 252,92" fill="#64748B"/>
+          <rect x="270" y="34" width="100" height="106" rx="12" fill="#ECFDF5" stroke="#A7F3D0"/>
+          <text x="320" y="64" text-anchor="middle" font-size="12" font-weight="700" fill="#047857">③ 恢复核对</text>
+          <text x="320" y="88" text-anchor="middle" font-size="10" fill="#065F46">处理结束或取消</text>
+          <text x="320" y="106" text-anchor="middle" font-size="10" fill="#065F46">自动恢复原样</text>
+        </svg>
+        <p>只看数据时，搜索结束就核对上网设置。选了「顺便下载」时，传输结束再恢复。若网页提示没核对成功，打开排查手册。</p>
+      </section>
+
+      <section class="card">
+        <span class="badge">第 4 步（搜索等微信连上时）</span>
+        <h2>完全退出重开微信，再点开「视频号」</h2>
+        <svg viewBox="0 0 380 175" aria-label="退出重开微信并打开视频号示意图">
+          <rect x="10" y="12" width="166" height="150" rx="12" fill="#FFFBEB" stroke="#FDE68A"/>
+          <text x="93" y="38" text-anchor="middle" font-size="11.5" font-weight="700" fill="#92400E">仅首次或组件更新需要</text>
+          <rect x="24" y="52" width="138" height="32" rx="8" fill="#2563EB"/>
+          <text x="93" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">点「帮我重开微信」</text>
+          <text x="93" y="106" text-anchor="middle" font-size="10" fill="#78350F">手动退：Mac 按 ⌘Q 看小圆点消失</text>
+          <text x="93" y="124" text-anchor="middle" font-size="10" fill="#78350F">Windows 右下角图标右键「退出」</text>
+          <text x="93" y="144" text-anchor="middle" font-size="10" font-weight="700" fill="#B45309">点左上角红叉 × 不算退出</text>
+
+          <rect x="190" y="12" width="180" height="150" rx="12" fill="#fff" stroke="#CBD5E1"/>
+          <rect x="190" y="12" width="54" height="150" rx="10" fill="#1E293B"/>
+          <text x="217" y="46" text-anchor="middle" font-size="10" fill="#94A3B8">聊天</text>
+          <text x="217" y="68" text-anchor="middle" font-size="10" fill="#94A3B8">朋友圈</text>
+          <rect x="195" y="78" width="44" height="24" rx="5" fill="#EA580C"/>
+          <text x="217" y="94" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">视频号</text>
+          <text x="307" y="58" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0F172A">打开左边栏「视频号」</text>
+          <rect x="256" y="74" width="102" height="62" rx="8" fill="#EFF6FF" stroke="#BFDBFE"/>
+          <text x="307" y="102" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1D4ED8">随便点开一条视频</text>
+          <text x="307" y="120" text-anchor="middle" font-size="9.5" fill="#475569">保持视频号开着即自动继续</text>
+        </svg>
+        <p>首次使用或更新搜索组件后，等工作台提示正在等微信，再完全退出并重开。平时搜索时，在电脑微信打开「视频号」并随便点开一条视频。</p>
+      </section>
+    </div>
+
+    <section class="quick-use" aria-labelledby="quick-use-title">
+      <h2 id="quick-use-title">进工作台后怎么用</h2>
+      <ul>
+        <li>顶栏有「关键词搜视频」「对标博主池」「下载队列」「已下载视频」。</li>
+        <li>默认同时下 3 条。缺视频检查工具时，按网页提示补装。上次停下的任务在下载队列里的「未完成」。</li>
+        <li>勾选作品后导出表格或口播稿。弹出「存储为」时可选位置，点取消就结束导出。浏览器没有选位置功能时，到下载文件夹找。</li>
+        <li>视频删了但稿还在，可以继续看稿。视频和稿都没了，作品会从「已下载视频」里收起。</li>
+      </ul>
+    </section>
+    <div class="note-box">
+      <p><strong>更新工作台</strong>　按顶栏提示点「更新」或「下完整包」。</p>
+      <p><strong>设置 DeepSeek 密钥</strong>　向维护同事领取后，在工作台右上角粘贴并保存。没设置时可以出原始识别稿。</p>
+      <p><strong>遇到报错</strong>　在本机状态里点「下载排查手册」，把整份文件交给你电脑上的 AI 助手。</p>
+    </div>
+  </main>
+</body>
+</html>

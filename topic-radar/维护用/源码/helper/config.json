@@ -1,0 +1,10 @@
+{
+  "helper_port": 8766,
+  "site_port": 8765,
+  "download_concurrency": 3,
+  "package_version": "C3-20261204-2",
+  "display_version": "V1.3.0",
+  "deepseek_base_url": "https://api.deepseek.com",
+  "deepseek_model": "deepseek-flash",
+  "deepseek_key_file": "~/.wxc-site/deepseek-api-key"
+}

@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>视频号选题工作台 · 启动包下载</title>
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --surface-soft: #F7F8F8;
+      --surface-muted: #F1F2F2;
+      --border: #E4E6E7;
+      --border-strong: #CED2D5;
+      --text: #181818;
+      --text-muted: #6A6A6A;
+      --cool: #3F7FA6;
+      --cool-hover: #326A8C;
+      --cool-soft: #EAF3F8;
+      --warn: #825A22;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--text);
+      background: var(--bg);
+      font: 14px/1.55 -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { width: min(100% - 64px, 1088px); margin-inline: auto; }
+    .topbar { border-bottom: 1px solid var(--border); }
+    .topbar-inner {
+      min-height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      padding-block: 12px;
+    }
+    .brand { font-size: 16px; font-weight: 700; }
+    .help { display: flex; flex-wrap: wrap; gap: 8px; }
+    .help a, .download {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 36px;
+      border: 1px solid transparent;
+      border-radius: var(--radius-sm);
+      padding: 4px 12px;
+      color: var(--cool-hover);
+      background: var(--cool-soft);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .help a:first-child { border-color: var(--border-strong); color: var(--text); background: var(--bg); }
+    .help a:hover { background: var(--surface-muted); }
+    :focus-visible { outline: 2px solid var(--cool); outline-offset: 4px; }
+    main { padding-block: 32px 40px; }
+    h1, h2 { margin: 0; font-size: 18px; font-weight: 700; }
+    h3 { margin: 0; font-size: 16px; font-weight: 600; }
+    p { margin: 0; }
+    .muted { color: var(--text-muted); }
+    .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px 24px; flex-wrap: wrap; }
+    .packages {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      align-items: start;
+      margin-top: 16px;
+    }
+    .package {
+      min-width: 0;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+    }
+    .platform-title { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; min-height: 24px; }
+    .platform-icon { display: inline-grid; place-items: center; width: 24px; height: 24px; color: var(--text-muted); }
+    .platform-icon svg, .download svg { width: 18px; height: 18px; }
+    .status { color: var(--warn); font-size: 12px; font-weight: 500; }
+    .package-meta { margin-top: 8px; color: var(--text-muted); font-variant-numeric: tabular-nums; }
+    .download { margin-top: 12px; color: #FFF; background: var(--cool); }
+    .download:hover { background: var(--cool-hover); }
+    .download.disabled { background: var(--surface-muted); color: var(--text-muted); cursor: not-allowed; }
+    .package details { margin-top: 12px; color: var(--text-muted); }
+    summary { width: fit-content; cursor: pointer; }
+    summary:hover { color: var(--cool-hover); }
+    dl { margin: 8px 0 0; }
+    dt { margin-top: 8px; color: var(--text); font-weight: 500; }
+    dd { margin: 0; overflow-wrap: anywhere; }
+    code { overflow-wrap: anywhere; }
+    .download-note { margin-top: 12px; color: var(--text-muted); }
+    .section { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--border); }
+    .release-notes { margin: 12px 0 0; padding-left: 24px; }
+    .release-notes li + li { margin-top: 8px; }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px 16px;
+      padding: 0;
+      margin: 12px 0;
+      list-style: none;
+      counter-reset: install;
+    }
+    .steps li { display: grid; grid-template-columns: 28px 1fr; align-items: start; gap: 8px; }
+    .steps li::before {
+      counter-increment: install;
+      content: counter(install);
+      display: grid;
+      width: 24px;
+      height: 24px;
+      place-items: center;
+      border-radius: var(--radius-sm);
+      color: var(--text-muted);
+      background: var(--surface-muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .steps strong { display: block; margin-bottom: 4px; }
+    .local-address { color: var(--cool-hover); text-underline-offset: 4px; }
+    .persist-note { display: flex; flex-wrap: wrap; gap: 4px 16px; color: var(--text-muted); }
+    .illustrations { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 8px; }
+    figure { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: start; align-content: start; gap: 4px; margin: 0; }
+    figure svg { display: block; width: min(100%, 328px); height: auto; }
+    figcaption { margin-top: 4px; font-weight: 600; }
+    @media (max-width: 760px) {
+      .wrap { width: calc(100% - 32px); }
+      main { padding-top: 24px; }
+      .packages, .steps { grid-template-columns: 1fr; }
+      .illustrations { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <span class="brand">视频号选题工作台</span>
+      <nav class="help" aria-label="使用帮助">
+        <a href="$visual_guide_url">首次使用图示</a>
+        <a href="$guide_url" download>下载排查手册</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section aria-labelledby="download-title">
+      <div class="section-head">
+        <h1 id="download-title">下载启动包</h1>
+        <p class="muted">选这台电脑对应的版本。Mac 可在「 → 关于本机」查看芯片。</p>
+      </div>
+      <div class="packages">
+        $packages
+      </div>
+      <p class="download-note">$bundle_note 浏览器拦住公司页的下载时，可在下载记录里选「保留」。</p>
+      <p class="download-note">Windows 打不开以 .local 结尾的地址时，请向维护同事索取公司电脑的数字地址。审批页地址以 /team/ 结尾，下载安装包请用维护同事给出的公司下载地址。</p>
+    </section>
+
+    $release_notes
+
+    <section class="section" aria-labelledby="start-title">
+      <h2 id="start-title">解压后怎么用</h2>
+      <ol class="steps" role="list">
+        <li><div><strong>解压启动包</strong><p class="muted">打开解压出来的文件夹。</p></div></li>
+        <li><div><strong>双击「启动工作台助手」</strong><p class="muted">浏览器会打开 <a class="local-address" href="$local_address"><code>$local_address</code></a>。</p></div></li>
+        <li><div><strong>完成首次配对</strong><p class="muted">在电脑上点同意，把弹窗里的口令输进网页。</p></div></li>
+      </ol>
+      <div class="persist-note">
+        <p>数据存在自己电脑上，下载页关了也能照常用。</p>
+        <p>以后有新版，按工作台顶栏的提示更新。</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="mac-title">
+      <h2 id="mac-title">Mac 首次启动遇到「无法打开」</h2>
+      <div class="illustrations">
+        <figure>
+          <figcaption>1. 在弹窗里点「完成」</figcaption>
+          <svg viewBox="0 0 360 165" role="img" aria-label="Mac 无法打开提示框示意图">
+            <rect x="8" y="8" width="344" height="149" rx="14" fill="#FFFFFF" stroke="#CED2D5" stroke-width="1.5"/>
+            <circle cx="180" cy="40" r="16" fill="#FBF7EF" stroke="#A17B42" stroke-width="1.5"/>
+            <text x="180" y="45" text-anchor="middle" font-size="16" font-weight="700" fill="#825A22">!</text>
+            <text x="180" y="75" text-anchor="middle" font-size="12.5" font-weight="700" fill="#181818">无法打开“启动工作台助手.command”</text>
+            <text x="180" y="94" text-anchor="middle" font-size="11" fill="#6A6A6A">Apple 无法验证它是否包含可能危害 Mac 的恶意软件。</text>
+            <rect x="74" y="114" width="96" height="28" rx="7" fill="#F1F2F2" stroke="#CED2D5"/>
+            <text x="122" y="132" text-anchor="middle" font-size="11.5" fill="#6A6A6A">移到废纸篓</text>
+            <rect x="190" y="114" width="96" height="28" rx="7" fill="#326A8C"/>
+            <text x="238" y="132" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">点「完成」</text>
+          </svg>
+          <p class="muted">旧版可用右键「打开」；弹窗写「好」时点「好」。</p>
+        </figure>
+        <figure>
+          <figcaption>2. 到「系统设置 → 隐私与安全性」放行</figcaption>
+          <svg viewBox="0 0 360 165" role="img" aria-label="系统设置隐私与安全性仍要打开示意图">
+            <rect x="8" y="8" width="344" height="149" rx="14" fill="#FFFFFF" stroke="#CED2D5" stroke-width="1.5"/>
+            <rect x="8" y="8" width="104" height="149" rx="12" fill="#F7F8F8"/>
+            <text x="20" y="34" font-size="11" fill="#6A6A6A">系统设置</text>
+            <rect x="16" y="46" width="88" height="24" rx="6" fill="#EAF3F8"/>
+            <text x="24" y="62" font-size="11" font-weight="700" fill="#326A8C">隐私与安全性</text>
+            <text x="128" y="34" font-size="12" font-weight="700" fill="#181818">安全性（向下滑到底部）</text>
+            <rect x="128" y="48" width="210" height="60" rx="8" fill="#FBF7EF" stroke="#E9DDC6"/>
+            <text x="138" y="68" font-size="11" fill="#181818">已阻止使用“启动工作台助手.command”</text>
+            <text x="138" y="84" font-size="10.5" fill="#6A6A6A">因为来自身份不明的开发者。</text>
+            <rect x="252" y="118" width="86" height="28" rx="7" fill="#326A8C"/>
+            <text x="295" y="136" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">仍要打开</text>
+          </svg>
+          <p class="muted">点「仍要打开」，输入开机密码，再双击启动文件。</p>
+        </figure>
+        <figure>
+          <figcaption>3. 终端闪一下就没了</figcaption>
+          <svg viewBox="0 0 360 165" role="img" aria-label="隐私与安全性放行工作台自带 Python 示意图">
+            <rect x="8" y="8" width="344" height="149" rx="14" fill="#FFFFFF" stroke="#CED2D5" stroke-width="1.5"/>
+            <rect x="8" y="8" width="104" height="149" rx="12" fill="#F7F8F8"/>
+            <text x="20" y="34" font-size="11" fill="#6A6A6A">系统设置</text>
+            <rect x="16" y="46" width="88" height="24" rx="6" fill="#EAF3F8"/>
+            <text x="24" y="62" font-size="11" font-weight="700" fill="#326A8C">隐私与安全性</text>
+            <text x="128" y="34" font-size="12" font-weight="700" fill="#181818">安全性（向下滑到底部）</text>
+            <rect x="128" y="48" width="210" height="60" rx="8" fill="#FBF7EF" stroke="#E9DDC6"/>
+            <text x="138" y="68" font-size="11" fill="#181818">已阻止使用“python3.12”</text>
+            <text x="138" y="84" font-size="10.5" fill="#6A6A6A">因为来自身份不明的开发者。</text>
+            <rect x="252" y="118" width="86" height="28" rx="7" fill="#326A8C"/>
+            <text x="295" y="136" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">仍要打开</text>
+          </svg>
+          <p class="muted">被拦的是工作台自带的 Python。同样点「仍要打开」，再双击启动文件。</p>
+        </figure>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
