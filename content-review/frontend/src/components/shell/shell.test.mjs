@@ -6,7 +6,7 @@ import { ACCOUNT_SEARCH_MIN, findSelectedOption, groupAccountOptions, shouldShow
 const read = path => readFileSync(new URL(path, import.meta.url), 'utf8')
 
 test('accounts are numbered by list order starting from one', () => {
-  const options = toAccountOptions([{ id: 9, name: '数学陈老师' }, { id: 3, name: '英语林老师' }, { id: 5, name: '' }])
+  const options = toAccountOptions([{ id: 9, name: '示例账号A' }, { id: 3, name: '示例账号B' }, { id: 5, name: '' }])
   assert.deepEqual(options.map(option => [option.value, option.badge]), [[9, 1], [3, 2], [5, 3]])
   assert.equal(options[2].label, '账号 3')
   assert.deepEqual(toAccountOptions(), [])
@@ -31,8 +31,8 @@ test('the selected option matches ids loosely and ignores missing or stale ids',
 
 // 12 个账号：4 号名字里有“1”，10、11、12 号的序号以 1 开头但不等于 1
 const TWELVE = toAccountOptions(
-  ['数学陈老师', '英语林老师', '语文王老师', '初二1班·物理周老师', '化学吴老师', '小升初规划·赵老师',
-    '高考志愿填报指导·孙老师工作室', '生物郑老师', '地理冯老师', '历史何老师', '政治许老师', 'Art 美术课'].map((name, index) => ({ id: index + 101, name })),
+  ['示例账号甲', '示例账号乙', '示例账号丙', '示例账号1组·内容号', '示例账号戊', '示例账号己·内容策划',
+    '示例账号庚·长文专栏与成长记录', '示例账号辛', '示例账号壬', '示例账号癸', '示例账号子', 'Art 美术课'].map((name, index) => ({ id: index + 101, name })),
 )
 const shape = groups => groups.map(group => [group.label, group.options.map(option => option.badge)])
 
@@ -50,9 +50,9 @@ test('serial numbers match exactly, not by prefix', () => {
 
 test('only one group with results drops the heading', () => {
   assert.deepEqual(shape(groupAccountOptions(TWELVE, '7')), [[null, [7]]])
-  assert.deepEqual(shape(groupAccountOptions(TWELVE, '老师')), [[null, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]]])
+  assert.deepEqual(shape(groupAccountOptions(TWELVE, '示例账号')), [[null, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]]])
   assert.deepEqual(shape(groupAccountOptions(TWELVE, '99')), [])
-  assert.deepEqual(shape(groupAccountOptions(TWELVE, '物理')), [[null, [4]]])
+  assert.deepEqual(shape(groupAccountOptions(TWELVE, '内容号')), [[null, [4]]])
 })
 
 test('an account shows up only once even when both its number and name match', () => {

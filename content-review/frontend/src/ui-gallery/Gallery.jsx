@@ -9,10 +9,10 @@ import '../components/shell/shell.css'
 import './gallery.css'
 
 const ACCOUNTS = [
-  { value: 1, label: '数学陈老师', badge: 1 },
-  { value: 2, label: '英语林老师', badge: 2 },
-  { value: 3, label: '语文周老师', badge: 3 },
-  { value: 4, label: '物理许老师', badge: 4 },
+  { value: 1, label: '示例账号A', badge: 1 },
+  { value: 2, label: '示例账号B', badge: 2 },
+  { value: 3, label: '示例账号C', badge: 3 },
+  { value: 4, label: '示例账号D', badge: 4 },
 ]
 const NOTES = [
   { id: 1, title: '三年级应用题拆解', date: '11月7日', views: 449, ctr: '10.1%', saves: 6, status: ['good', '资料齐'] },
@@ -78,10 +78,10 @@ function Forms() {
   return (
     <div className="g-board">
       <div className="g-grid g-cols-4">
-        <Field label="账号名称" hint="常态"><TextInput placeholder="例如：数学陈老师" /></Field>
+        <Field label="账号名称" hint="常态"><TextInput placeholder="例如：示例账号A" /></Field>
         <Field label="账号名称" hint="最多 20 个字"><TextInput value={name} onChange={event => setName(event.target.value)} /></Field>
         <Field label="小红书号" error="小红书号不能有空格"><TextInput defaultValue="xhs 0001" /></Field>
-        <Field label="账号名称" hint="不能改"><TextInput value="数学陈老师" disabled readOnly /></Field>
+        <Field label="账号名称" hint="不能改"><TextInput value="示例账号A" disabled readOnly /></Field>
         <Field label="搜索"><SearchInput placeholder="搜索笔记标题" /></Field>
         <Field label="本期复盘（编辑报告时）" className="g-span-3"><TextArea defaultValue="先换标题再发一次，周三观察 48 小时观看。" /></Field>
       </div>
@@ -177,15 +177,15 @@ function Overlays() {
       <Button variant="primary" onClick={() => setOpen('drawer')}>新增账号（抽屉）</Button>
       <span className="g-cap">Esc 能关，关掉后焦点回到按钮</span>
       <Dialog open={open === 'ai'} onClose={close} busy={busy} title="生成 AI 深度洞察？" description="会调用模型，可能产生费用。"
-        facts={[['分析范围', '数学陈老师 · 11月1日–11月7日'], ['用到的材料', '3 篇数据 · 1 篇正文']]}
+        facts={[['分析范围', '示例账号A · 11月1日–11月7日'], ['用到的材料', '3 篇数据 · 1 篇正文']]}
         actions={<><Button onClick={close} disabled={busy}>取消</Button><Button variant="primary" loading={busy} loadingText="提交中" onClick={startAi} data-autofocus>开始分析</Button></>} />
-      <Dialog open={open === 'remove'} onClose={close} title="移除“物理许老师”？" description="移除后可以在空间设置里恢复，已有报告不受影响。"
+      <Dialog open={open === 'remove'} onClose={close} title="移除“示例账号D”？" description="移除后可以在空间设置里恢复，已有报告不受影响。"
         actions={<><Button onClick={close} data-autofocus>取消</Button><Button variant="danger" onClick={() => { close(); toast({ message: '账号已移除，可在空间设置恢复', tone: 'warn' }) }}>移除</Button></>} />
       <Dialog open={open === 'leave'} onClose={close} closable={false} title="有没保存的修改" description="离开后，这次的修改会丢失。"
         actions={<><Button onClick={close} data-autofocus>继续编辑</Button><Button variant="danger" onClick={close}>离开</Button></>} />
       <Drawer open={open === 'drawer'} onClose={close} title="新增账号"
         footer={<><Button onClick={close}>取消</Button><Button variant="primary" onClick={() => { close(); toast('账号已保存') }}>保存</Button></>}>
-        <Field label="账号名称"><TextInput placeholder="例如：数学陈老师" data-autofocus /></Field>
+        <Field label="账号名称"><TextInput placeholder="例如：示例账号A" data-autofocus /></Field>
         <Field label="小红书号" hint="选填"><TextInput /></Field>
       </Drawer>
     </div>
@@ -205,7 +205,7 @@ function States() {
   )
 }
 
-const SHELL_ACCOUNTS = ['数学陈老师', '英语林老师', '语文王老师', '初二1班·物理周老师', '化学吴老师', '小升初规划·赵老师', '高考志愿填报指导·孙老师工作室'].map((name, index) => ({ id: index + 1, name }))
+const SHELL_ACCOUNTS = ['示例账号A', '示例账号B', '示例账号C', '示例1组·内容号', '示例账号E', '示例账号F·内容策划', '示例账号G·长文专栏与成长记录'].map((name, index) => ({ id: index + 1, name }))
 
 function SwitcherDemo({ caption, accounts, initial }) {
   const [selected, setSelected] = useState(initial)
