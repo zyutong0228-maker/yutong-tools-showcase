@@ -1,0 +1,32 @@
+[
+  {
+    "id": "demo-yuexiu-park",
+    "name": "星光示范店·越秀公园",
+    "address": "广州市越秀区解放北路888号（示例地址）",
+    "nearbyReference": "越秀公园地铁站附近"
+  },
+  {
+    "id": "demo-beijing-road",
+    "name": "星光示范店·北京路",
+    "address": "广州市越秀区中山五路666号（示例地址）",
+    "nearbyReference": "公园前地铁站附近"
+  },
+  {
+    "id": "demo-dongshankou",
+    "name": "星光示范店·东山",
+    "address": "广州市越秀区署前路888号（示例地址）",
+    "nearbyReference": "东山地铁站附近"
+  },
+  {
+    "id": "demo-zhujiang",
+    "name": "星光示范店·珠江新城",
+    "address": "广州市天河区花城大道999号（示例地址）",
+    "nearbyReference": "珠江新城地铁站附近"
+  },
+  {
+    "id": "demo-tianhe",
+    "name": "星光示范店·体育西",
+    "address": "广州市天河区天河路777号（示例地址）",
+    "nearbyReference": "体育西路地铁站附近"
+  }
+]

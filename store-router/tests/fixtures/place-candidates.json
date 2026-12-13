@@ -1,0 +1,16 @@
+{
+  "candidates": [
+    {
+      "id": "wanda-gz",
+      "title": "万达广场",
+      "address": "广东省广州市白云区云城东路",
+      "location": { "lat": 23.18, "lng": 113.27 }
+    },
+    {
+      "id": "wanda-fs",
+      "title": "万达广场",
+      "address": "广东省佛山市南海区桂城街道",
+      "location": { "lat": 23.03, "lng": 113.13 }
+    }
+  ]
+}

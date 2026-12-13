@@ -1,0 +1,10 @@
+{
+  "candidates": [
+    {
+      "id": "yuexiu-park",
+      "title": "越秀公园",
+      "address": "广东省广州市越秀区解放北路",
+      "location": { "lat": 23.137, "lng": 113.264 }
+    }
+  ]
+}

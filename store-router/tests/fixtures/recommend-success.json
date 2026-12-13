@@ -1,0 +1,233 @@
+{
+  "queryLocation": {
+    "lat": 23.137,
+    "lng": 113.264
+  },
+  "stores": [
+    {
+      "id": "top-store",
+      "name": "测试第一推荐店",
+      "address": "广州市越秀区测试路 1 号",
+      "nearbyReference": "测试小学门口",
+      "location": {
+        "lat": 23.138,
+        "lng": 113.265
+      },
+      "straightLineDistance": 0.5,
+      "drivingDurationMinutes": 8,
+      "drivingDistanceKm": 0.9,
+      "transitDurationMinutes": 15,
+      "transitWalkingMinutes": 4,
+      "busNoSubwayDurationMinutes": 18,
+      "busNoSubwayWalkingMinutes": 5,
+      "subwayDurationMinutes": null,
+      "subwayWalkingMinutes": null,
+      "walkingDistanceKm": 0.5,
+      "walkingDurationMinutes": 6,
+      "isWalkRecommended": true,
+      "transit": {
+        "duration": 15,
+        "distance": 1200,
+        "walkingDuration": 4
+      },
+      "busNoSubway": {
+        "duration": 18,
+        "distance": 1500,
+        "walkingDuration": 5
+      },
+      "driving": {
+        "duration": 8,
+        "distance": 900,
+        "polyline": [
+          { "lat": 23.137, "lng": 113.264 },
+          { "lat": 23.138, "lng": 113.265 }
+        ]
+      }
+    },
+    {
+      "id": "drive-store",
+      "name": "测试开车推荐店",
+      "address": "广州市越秀区测试路 4 号",
+      "nearbyReference": "停车场旁",
+      "location": {
+        "lat": 23.141,
+        "lng": 113.268
+      },
+      "straightLineDistance": 2.4,
+      "drivingDurationMinutes": 5,
+      "drivingDistanceKm": 1.4,
+      "transitDurationMinutes": 25,
+      "transitWalkingMinutes": 8,
+      "busNoSubwayDurationMinutes": 30,
+      "busNoSubwayWalkingMinutes": 10,
+      "subwayDurationMinutes": 20,
+      "subwayWalkingMinutes": 6,
+      "walkingDistanceKm": 2.4,
+      "walkingDurationMinutes": 29,
+      "isWalkRecommended": false,
+      "transit": {
+        "duration": 25,
+        "distance": 2600,
+        "walkingDuration": 8
+      },
+      "busNoSubway": {
+        "duration": 30,
+        "distance": 3000,
+        "walkingDuration": 10
+      },
+      "driving": {
+        "duration": 5,
+        "distance": 1400
+      }
+    },
+    {
+      "id": "bus-store",
+      "name": "测试公交推荐店",
+      "address": "广州市越秀区测试路 5 号",
+      "nearbyReference": "公交站旁",
+      "location": {
+        "lat": 23.142,
+        "lng": 113.269
+      },
+      "straightLineDistance": 2.8,
+      "drivingDurationMinutes": 16,
+      "drivingDistanceKm": 2.9,
+      "transitDurationMinutes": 22,
+      "transitWalkingMinutes": 7,
+      "busNoSubwayDurationMinutes": 9,
+      "busNoSubwayWalkingMinutes": 3,
+      "subwayDurationMinutes": null,
+      "subwayWalkingMinutes": null,
+      "walkingDistanceKm": 2.8,
+      "walkingDurationMinutes": 34,
+      "isWalkRecommended": false,
+      "transit": {
+        "duration": 22,
+        "distance": 2400,
+        "walkingDuration": 7
+      },
+      "busNoSubway": {
+        "duration": 9,
+        "distance": 1900,
+        "walkingDuration": 3
+      },
+      "driving": {
+        "duration": 16,
+        "distance": 2900
+      }
+    },
+    {
+      "id": "subway-store",
+      "name": "测试地铁推荐店",
+      "address": "广州市越秀区测试路 6 号",
+      "nearbyReference": "地铁口旁",
+      "location": {
+        "lat": 23.143,
+        "lng": 113.27
+      },
+      "straightLineDistance": 3.2,
+      "drivingDurationMinutes": 18,
+      "drivingDistanceKm": 3.4,
+      "transitDurationMinutes": 12,
+      "transitWalkingMinutes": 4,
+      "busNoSubwayDurationMinutes": 26,
+      "busNoSubwayWalkingMinutes": 8,
+      "subwayDurationMinutes": 12,
+      "subwayWalkingMinutes": 4,
+      "walkingDistanceKm": 3.2,
+      "walkingDurationMinutes": 39,
+      "isWalkRecommended": false,
+      "transit": {
+        "duration": 12,
+        "distance": 2200,
+        "walkingDuration": 4
+      },
+      "busNoSubway": {
+        "duration": 26,
+        "distance": 3600,
+        "walkingDuration": 8
+      },
+      "driving": {
+        "duration": 18,
+        "distance": 3400
+      }
+    }
+  ],
+  "modes": {
+    "comprehensive": {
+      "top": {
+        "$ref": "top-store"
+      },
+      "alternatives": [
+        {
+          "$ref": "drive-store"
+        },
+        {
+          "$ref": "bus-store"
+        },
+        {
+          "$ref": "subway-store"
+        }
+      ],
+      "mapStores": [],
+      "copyText": "您这个位置距离【测试第一推荐店】很近，建议直接步行前往，步行大约 6 分钟，距离约 0.5 公里。开车或公共交通不一定更方便。另一个备选是【测试开车推荐店】。"
+    },
+    "driving": {
+      "top": {
+        "$ref": "drive-store"
+      },
+      "alternatives": [
+        {
+          "$ref": "top-store"
+        },
+        {
+          "$ref": "bus-store"
+        },
+        {
+          "$ref": "subway-store"
+        }
+      ],
+      "mapStores": [],
+      "copyText": "如果您开车，优先考虑【测试开车推荐店】。"
+    },
+    "bus": {
+      "top": {
+        "$ref": "bus-store"
+      },
+      "alternatives": [
+        {
+          "$ref": "top-store"
+        },
+        {
+          "$ref": "subway-store"
+        },
+        {
+          "$ref": "drive-store"
+        }
+      ],
+      "mapStores": [],
+      "copyText": "如果您主要坐公交，优先考虑【测试公交推荐店】。"
+    },
+    "subway": {
+      "top": {
+        "$ref": "subway-store"
+      },
+      "alternatives": [
+        {
+          "$ref": "drive-store"
+        },
+        {
+          "$ref": "top-store"
+        },
+        {
+          "$ref": "bus-store"
+        }
+      ],
+      "mapStores": [],
+      "copyText": "如果您坐地铁，优先考虑【测试地铁推荐店】。"
+    }
+  },
+  "meta": {
+    "storeCount": 4
+  }
+}
