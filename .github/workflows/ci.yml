@@ -1,0 +1,86 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  store-router:
+    name: Store Router (Next.js + Playwright)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: store-router
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: store-router/package-lock.json
+      - name: Install dependencies
+        run: npm ci
+      - name: Lint
+        run: npm run lint
+      - name: Typecheck
+        run: npx tsc --noEmit
+      - name: Build
+        run: npm run build
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Run Playwright tests
+        run: npx playwright test --project=chromium
+
+  content-review:
+    name: Content Review (FastAPI + React + Userscript)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: content-review
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: content-review/backend/requirements.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: content-review/frontend/package-lock.json
+      - name: Install backend dependencies
+        run: pip install -r backend/requirements.txt
+      - name: Compile backend Python sources
+        run: python -m compileall -q backend
+      - name: Run backend unit tests and quality gate
+        run: |
+          FUPAN_RUNTIME_FILE=/tmp/fupan-ci-unused.json PYTHONPATH=backend python -m unittest discover -s backend/tests -t backend/tests -p 'test_*.py'
+          PYTHONPATH=backend:backend/tests python backend/verify_analysis_quality_gate.py
+      - name: Install frontend dependencies & verify
+        run: |
+          npm --prefix frontend ci
+          npm --prefix frontend run verify
+      - name: Run userscript tests
+        run: node --test tools/userscripts/xhs-note-collector.test.cjs
+
+  topic-radar:
+    name: Topic Radar (Python Unittest + JS UI Checks)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: topic-radar
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install openpyxl
+        run: pip install openpyxl
+      - name: Run unit tests
+        run: python -m unittest discover -s 维护用/源码/tests -v
