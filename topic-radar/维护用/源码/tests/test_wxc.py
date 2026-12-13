@@ -881,7 +881,7 @@ class DownloadAppTests(Base):
         workspace.mkdir()
         mock_bin = self.temp / "mock-bin"
         mock_bin.mkdir(exist_ok=True)
-        write_exe(mock_bin / "security", "#!/bin/sh\nexit 0\n")
+        write_exe(mock_bin / "security", "import sys\nsys.exit(0)\n")
         runtime = Path(os.environ["WX_CHANNELS_RUNTIME"])
         (runtime / "certs").mkdir(parents=True, exist_ok=True)
         (runtime / "certs" / "channels-local-ca.pem").write_text("x", encoding="utf-8")
